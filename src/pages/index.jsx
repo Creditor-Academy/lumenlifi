@@ -12,7 +12,8 @@ import DeferredAnalytics from '../components/common/DeferredAnalytics';
 import LiFiEcosystem from '../components/sections/home/LiFiEcosystem';
 
 
-const Footer = dynamic(() => import('../components/common/Footer'), { ssr: false });
+// Footer is server-rendered (as on every other page) so its internal links are in the HTML crawlers read.
+const Footer = dynamic(() => import('../components/common/Footer'));
 const ComingSoonPolePopup = dynamic(() => import('../components/common/ComingSoonPolePopup'), {
   ssr: false,
 });

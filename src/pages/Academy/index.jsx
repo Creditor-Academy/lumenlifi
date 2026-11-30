@@ -433,6 +433,7 @@ function HeroSection() {
                     width={260}
                     height={350}
                     priority={index === 0}
+                    fetchPriority={index === 0 ? 'high' : undefined}
                     loading={index === 0 ? undefined : index < 3 ? 'eager' : 'lazy'}
                     className="absolute inset-0 z-0 h-full w-full object-cover"
                   />
@@ -1032,8 +1033,6 @@ export default function AcademyPage() {
           name="keywords"
           content="LiFi academy, learn LiFi, LiFi course, LiFi tutorial, LiFi training, LiFi guide, LumenFi, Lumen LiFi"
         />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
       </Head>
       <Header />
       <main className="flex-grow">
