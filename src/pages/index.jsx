@@ -2,7 +2,7 @@ import dynamic from 'next/dynamic';
 import Head from 'next/head';
 import Header from '../components/common/Header';
 import PageMeta from '../components/seo/PageMeta';
-import HeroSection, { HERO_POSTER } from '../components/sections/home/HeroSection';
+import HeroSection from '../components/sections/home/HeroSection';
 import HeroPreorderSection from '../components/sections/home/HeroPreorderSection';
 import AboutSection from '../components/sections/home/AboutSection';
 import LazyOnVisible from '../components/sections/home/LazyOnVisible';
@@ -33,7 +33,6 @@ export default function HomePage() {
           content="LiFi, LiFi lamp, light fidelity, LiFi technology, wireless internet through light, secure wireless, LumenFi, Lumen LiFi"
         />
         <meta name="google-site-verification" content="p7igAeUvEgb6CSKU_7ZtQzpNA2wZIvToRGFQCZ3eIUs" />
-        <link rel="preload" as="image" href={HERO_POSTER} fetchPriority="high" />
       </Head>
 
       <noscript>
