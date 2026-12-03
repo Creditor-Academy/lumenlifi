@@ -2049,6 +2049,435 @@ export const BLOG_POSTS = [
       }
     ]
   },
+  {
+    "slug": "wifi-7-router-setup",
+    "category": "Product Guide",
+    "date": "Dec 31, 2026",
+    "dateIso": "2026-12-31",
+    "title": "How to Set Up a Wi-Fi 7 Router at Home: A Practical Checklist",
+    "metaTitle": "Wi-Fi 7 Router Setup: A Home Checklist | Lumen LiFi",
+    "metaDescription": "Just got a Wi-Fi 7 router? A step-by-step setup checklist: placement, bands, Multi-Link Operation, security, firmware and device checks, so your home network gets the most from it.",
+    "metaKeywords": "wifi 7 router setup, how to set up wifi 7 router, wifi 7 settings, wifi 7 mlo setup, 6ghz wifi setup, wifi 7 compatible devices",
+    "focusKeyword": "wifi 7 router setup",
+    "excerpt": "A new Wi-Fi 7 router can feel like it should just work out of the box, and it often does. But a few choices during setup decide whether your home actually benefits from the newer standard or simply runs the way your old router did. This checklist walks through them in order, in plain language.",
+    "readTime": "7 min read",
+    "image": "/images/blog/wifi-7-router-setup.webp",
+    "imageAlt": "How to Set Up a Wi-Fi 7 Router at Home: A Practical Checklist",
+    "sections": [
+      {
+        "type": "p",
+        "text": "A new Wi-Fi 7 router can feel like it should just work out of the box, and it often does. But a few choices during setup decide whether your home actually benefits from the newer standard or simply runs the way your old router did. This checklist walks through them in order, in plain language."
+      },
+      {
+        "type": "p",
+        "text": "If you are still deciding whether to upgrade at all, start with [Is Wi-Fi 7 worth the upgrade?](/blogs/is-wifi-7-worth-the-upgrade). If you want to know what changed between generations, see [Wi-Fi 6 vs Wi-Fi 7](/blogs/wifi-6-vs-wifi-7)."
+      },
+      {
+        "type": "h2",
+        "text": "Before you unbox: check three things"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Your internet plan. A faster home network cannot make the connection coming into your home faster. Wi-Fi 7 mainly helps how quickly and smoothly devices talk to each other and to the router.",
+          "Your devices. Only devices with Wi-Fi 7 support can use its newest features, such as wider channels and Multi-Link Operation. Older devices still connect, using the standard they already support.",
+          "Where the internet line enters your home. This often decides where the router can go. Note whether you can run a cable from that point to a more central spot."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Step 1: Put the router in the right place"
+      },
+      {
+        "type": "p",
+        "text": "Placement still matters more than almost any setting."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Aim for a central, raised, open spot, such as a shelf in a hallway or living room.",
+          "Keep it out of cupboards, away from the floor and away from large metal objects, mirrors and fish tanks.",
+          "Remember that the 5 GHz and 6 GHz bands carry more data but lose strength through walls faster than 2.4 GHz. Rooms several walls away may stay on 2.4 GHz or need another access point."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If some rooms were weak with your old router, our guide to [Wi-Fi dead zones](/blogs/wifi-dead-zones) covers the common causes and fixes."
+      },
+      {
+        "type": "h2",
+        "text": "Step 2: Use the app or web setup, and update firmware first"
+      },
+      {
+        "type": "p",
+        "text": "Most routers are set up through a mobile app or a web page shown on the box or in the manual."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Change the default admin password to a long, unique one.",
+          "Check for a firmware update before changing other settings. Early firmware for a new standard often gets fixes for stability and compatibility.",
+          "Turn on automatic updates if the router offers them."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Step 3: Decide how to handle the bands"
+      },
+      {
+        "type": "p",
+        "text": "A Wi-Fi 7 router usually broadcasts on 2.4 GHz, 5 GHz and 6 GHz. You have two common choices:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "One network name for all bands. The router steers each device to a suitable band. This is simplest and works well in most homes.",
+          "Separate names per band. Useful if a few older smart-home devices only connect on 2.4 GHz, or if you want to test the 6 GHz band on its own."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "A middle path many households use: one main network for everyday devices, plus a separate 2.4 GHz network for older smart plugs, cameras and sensors."
+      },
+      {
+        "type": "h2",
+        "text": "Step 4: Turn on the Wi-Fi 7 features"
+      },
+      {
+        "type": "p",
+        "text": "Look for these settings. Names vary between routers, and some are on by default."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Multi-Link Operation (MLO). Lets a compatible device use more than one band at the same time, which can make the connection steadier when one band is busy. Some routers create a separate MLO network; connect your Wi-Fi 7 devices to it.",
+          "320 MHz channels on 6 GHz. Wider channels can carry more data to compatible devices. If you live in a crowded building and see drop-outs, try a narrower width.",
+          "Preamble puncturing. Lets the router keep using most of a wide channel when part of it has interference. Leave it on if the option exists."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The rules for the 6 GHz band differ between countries, so the options you see may depend on where you live."
+      },
+      {
+        "type": "h2",
+        "text": "Step 5: Set up security properly"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Use WPA3. The 6 GHz band requires it, and it is the current Wi-Fi security standard.",
+          "If older devices cannot join, use the WPA2/WPA3 mixed mode on the 2.4 GHz or 5 GHz network only, rather than lowering security everywhere.",
+          "Turn off WPS if you do not use it.",
+          "Create a separate guest network for visitors and, if you like, for smart-home gadgets."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Step 6: Reconnect devices in a sensible order"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Connect your Wi-Fi 7 devices first, to the main or MLO network.",
+          "Then laptops, phones, TVs and consoles.",
+          "Finally smart-home devices, which may need their own apps to switch networks."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Giving the new network the same name and password as the old one can save time, but it can also leave some devices stuck on old settings. If a device misbehaves, \"forget\" the network on it and join again."
+      },
+      {
+        "type": "h2",
+        "text": "Which devices will notice the difference?"
+      },
+      {
+        "type": "p",
+        "text": "Devices with Wi-Fi 7 support that move a lot of data, such as recent laptops, phones and streaming or gaming devices, are the ones most likely to benefit. We cover this in more detail in [Is Wi-Fi 7 worth the upgrade?](/blogs/is-wifi-7-worth-the-upgrade). For a desktop, TV or console that never moves, a network cable is still the steadiest link."
+      },
+      {
+        "type": "h2",
+        "text": "Step 7: Test, then fine-tune"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Walk through the house with your phone and note rooms where the connection drops or slows.",
+          "Run a speed test in the same spots at the same time of day, before and after any change.",
+          "If one area stays weak, move the router, add a mesh node or a wired access point, rather than changing advanced settings at random."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Where LiFi fits alongside Wi-Fi 7"
+      },
+      {
+        "type": "p",
+        "text": "Wi-Fi 7 improves how radio-based Wi-Fi handles busy homes, but it still shares the air with neighbouring networks. [LiFi](/what-is-lifi) sends data using light instead of radio, so the connection stays within the area the light covers and does not compete for Wi-Fi channels."
+      },
+      {
+        "type": "p",
+        "text": "The [Lumen LiFi Lamp](/lifi-lamp) combines Wi-Fi 7 and LiFi in one piece of home décor, and the [LumenFi router](/products/lumenfi-router) brings Wi-Fi 7 and LiFi together in one hub. Read [how Wi-Fi 7 and LiFi work in one lamp](/blogs/wifi-7-and-lifi-in-one-lamp-how-it-works), or [contact us](/contact) to ask which setup suits your home."
+      },
+      {
+        "type": "h2",
+        "text": "FAQ"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "How do I set up a Wi-Fi 7 router?",
+            "a": "Place it centrally and in the open, run the setup app or web page, update the firmware, set a strong admin password, choose how to handle the bands, turn on WPA3 and Multi-Link Operation, then reconnect your devices and test each room."
+          },
+          {
+            "q": "Do I need to change any settings to get Wi-Fi 7 features?",
+            "a": "Sometimes. Multi-Link Operation and 320 MHz channels are on by default on some routers and need switching on, or a separate network, on others. Check the router's wireless or advanced settings."
+          },
+          {
+            "q": "Will my older devices work with a Wi-Fi 7 router?",
+            "a": "Yes. Wi-Fi 7 routers support older Wi-Fi standards, so older devices connect as before. They just cannot use Wi-Fi 7-only features."
+          },
+          {
+            "q": "Should I use one network name or separate names for each band?",
+            "a": "One name is simplest for most homes. Separate names help if some older smart-home devices only connect on 2.4 GHz or if you want to test the 6 GHz band on its own."
+          },
+          {
+            "q": "Why can't some devices see the 6 GHz network?",
+            "a": "Only devices that support 6 GHz can see it, and the band requires WPA3 security. The rules for 6 GHz also differ by country, so availability can vary."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "mesh-wifi-vs-router",
+    "category": "Product Guide",
+    "date": "Jan 7, 2027",
+    "dateIso": "2027-01-07",
+    "title": "Mesh Wi-Fi vs a Single Router: Which One Suits Your Home?",
+    "metaTitle": "Mesh Wi-Fi vs Single Router: Which Suits Your Home? | Lumen LiFi",
+    "metaDescription": "Mesh Wi-Fi or one good router? A plain-language guide to how each works, which home layouts suit which, and how wired backhaul and light-based connections fit in.",
+    "metaKeywords": "mesh wifi vs router, do i need mesh wifi, mesh wifi vs single router, mesh vs router for large home, wired backhaul mesh, mesh wifi 7",
+    "focusKeyword": "mesh wifi vs router",
+    "excerpt": "When some rooms in a home get a weak signal, the usual advice is \"get a mesh system.\" Sometimes that is the right answer. Often a single, well-placed router does the job just as well, for less money and with less to manage. This guide explains how each option works and how to tell which one your home actually needs.",
+    "readTime": "8 min read",
+    "image": "/images/blog/mesh-wifi-vs-router.webp",
+    "imageAlt": "Mesh Wi-Fi vs a Single Router: Which One Suits Your Home?",
+    "sections": [
+      {
+        "type": "p",
+        "text": "When some rooms in a home get a weak signal, the usual advice is \"get a mesh system.\" Sometimes that is the right answer. Often a single, well-placed router does the job just as well, for less money and with less to manage. This guide explains how each option works and how to tell which one your home actually needs."
+      },
+      {
+        "type": "p",
+        "text": "If you are not sure yet why some rooms are weak, start with our guide to [Wi-Fi dead zones](/blogs/wifi-dead-zones). Many weak spots come from placement or interference, and fixing those costs nothing."
+      },
+      {
+        "type": "h2",
+        "text": "How a single router works"
+      },
+      {
+        "type": "p",
+        "text": "A single router sends Wi-Fi out from one point. Every device in the home connects to that one box. Its reach depends on where it sits, what the signal has to pass through (walls, floors, metal, water) and which band a device uses. The 2.4 GHz band travels further through walls; the 5 GHz and 6 GHz bands carry more data but fade faster as they pass through obstacles."
+      },
+      {
+        "type": "h3",
+        "text": "Strengths"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "One device to set up, update and secure.",
+          "No hand-offs between units, so nothing to tune.",
+          "Lower cost than buying several units."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Limits"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Coverage ends where the signal from one spot runs out.",
+          "Rooms far from the router, on another floor or behind dense walls may stay weak no matter what settings you change."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How a mesh system works"
+      },
+      {
+        "type": "p",
+        "text": "A mesh system uses two or more units that work as one network. One unit connects to your modem or internet line; the others (often called satellites or nodes) are placed around the home. They share one network name and password, and devices move between units as you walk around."
+      },
+      {
+        "type": "p",
+        "text": "The units also have to talk to each other. That link is called backhaul. It can be:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Wireless backhaul: the units pass data to each other over Wi-Fi. Easy to install, but the link shares airtime with your devices, and every wall between units weakens it.",
+          "Wired backhaul: the units are joined by Ethernet cable. This keeps the wireless airtime free for your devices and is usually the more stable option when cabling is possible."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Strengths"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Extends coverage to rooms one router cannot reach.",
+          "One network name across the home, with automatic hand-offs.",
+          "Can be expanded later by adding a unit."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Limits"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "More devices to buy, place, power and keep updated.",
+          "With wireless backhaul, each extra hop can reduce what reaches the furthest rooms.",
+          "Poor placement of the units recreates the same weak spots you started with."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Which homes suit a single router?"
+      },
+      {
+        "type": "p",
+        "text": "A single router is often enough when:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The home is compact, or most of the living space is on one floor.",
+          "You can place the router centrally, in the open and off the floor.",
+          "The weak rooms are close to the router and only a wall or two away.",
+          "Most heavy use (streaming, video calls, gaming) happens in a few rooms near the router."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Before buying anything, try moving the router to a more central spot and updating its firmware. Our [Wi-Fi 7 router setup checklist](/blogs/wifi-7-router-setup) walks through placement and settings step by step, and most of it applies to any recent router."
+      },
+      {
+        "type": "h2",
+        "text": "Which homes suit mesh?"
+      },
+      {
+        "type": "p",
+        "text": "Mesh is more likely to help when:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The home has several floors, a long narrow layout or rooms far from the internet line.",
+          "Walls or floors are made of dense materials such as concrete, brick or stone.",
+          "The internet line enters at one end of the home and you cannot move the router.",
+          "You need steady coverage in an outbuilding, garden office or garage that is close enough for a unit to reach."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you can run Ethernet between rooms, plan for wired backhaul. If you cannot, place each unit roughly halfway between the main unit and the weak area, rather than inside the weak area itself, so the units can still hear each other well."
+      },
+      {
+        "type": "h2",
+        "text": "What about range extenders and access points?"
+      },
+      {
+        "type": "p",
+        "text": "Two other options sit between \"one router\" and \"full mesh\":"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Range extenders repeat the router's signal from a second spot. They are simple and low cost, but many create a separate network name and do not hand devices over smoothly. They suit one stubborn room more than a whole home.",
+          "Wired access points connect to the router by cable and broadcast Wi-Fi from where you put them. With matching settings they can behave much like wired-backhaul mesh. They take more setup but give a stable result where cabling exists."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Does Wi-Fi 7 change the decision?"
+      },
+      {
+        "type": "p",
+        "text": "Wi-Fi 7 adds features such as wider channels on the 6 GHz band and Multi-Link Operation, which lets a supporting device use more than one band at the same time. These mainly help devices that also support Wi-Fi 7, and they do not stop walls from weakening the higher bands."
+      },
+      {
+        "type": "p",
+        "text": "So the layout question stays the same: a newer standard does not, by itself, turn a home that needs more coverage points into one that does not. If you are weighing an upgrade, see [Is Wi-Fi 7 worth the upgrade?](/blogs/is-wifi-7-worth-the-upgrade) and [Wi-Fi 6 vs Wi-Fi 7](/blogs/wifi-6-vs-wifi-7). For a Wi-Fi 7 router option, see the [LumenFi router](/products/lumenfi-router)."
+      },
+      {
+        "type": "h2",
+        "text": "Where light-based connectivity fits"
+      },
+      {
+        "type": "p",
+        "text": "Radio Wi-Fi spreads through a whole floor; light-based connectivity (LiFi) works within the light from a fixture or lamp. That makes it a different tool from mesh: rather than stretching coverage across the home, it gives a connection in a specific spot, such as a desk or reading corner, alongside your Wi-Fi."
+      },
+      {
+        "type": "p",
+        "text": "Some households use both: a router or mesh system for whole-home coverage, plus a light-based connection where they work. To understand how the two compare, read [LiFi vs Wi-Fi](/blogs/lifi-vs-wifi), or see how the two are combined in [Wi-Fi 7 and LiFi in one lamp](/blogs/wifi-7-and-lifi-in-one-lamp-how-it-works) and on the [LiFi lamp](/lifi-lamp) page."
+      },
+      {
+        "type": "h2",
+        "text": "A quick way to decide"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Fix placement first. Move the router to a central, open, raised spot and update its firmware.",
+          "Walk the home with a phone. Note which rooms still struggle, and whether they are near or far from the router.",
+          "Only one or two weak rooms nearby? Try an extender or a wired access point in that area.",
+          "Several weak rooms, multiple floors or dense walls? A mesh system is likely the better fit, ideally with wired backhaul.",
+          "Need a dependable connection in one work spot? Consider adding light-based connectivity there, alongside your Wi-Fi."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Do I need mesh Wi-Fi?",
+            "a": "Not always. If your home is compact and the router can sit centrally, a single router often covers it. Mesh helps most in homes with several floors, long layouts, dense walls or a router stuck at one end."
+          },
+          {
+            "q": "Is mesh Wi-Fi better than a single router?",
+            "a": "Neither is better in every home. Mesh adds coverage points; a single router is simpler and cheaper. The right choice depends on your layout and where the weak rooms are."
+          },
+          {
+            "q": "What is wired backhaul?",
+            "a": "It is an Ethernet cable connecting the units of a mesh system to each other. It keeps the wireless airtime free for your devices and usually gives a more stable link than wireless backhaul."
+          },
+          {
+            "q": "Will a mesh system make my internet plan faster?",
+            "a": "No. Mesh improves how far and how evenly Wi-Fi reaches inside your home. It cannot raise the speed of the connection coming into your home from your provider."
+          },
+          {
+            "q": "Can I mix a router with a LiFi lamp?",
+            "a": "Yes. Light-based connectivity works alongside Wi-Fi, giving a connection within the light at a specific spot while the router or mesh system covers the rest of the home."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Have a question about setting up connectivity in your home? [Contact the Lumen LiFi team](/contact)."
+      }
+    ]
+  },
 ];
 
 export function getPostBySlug(slug) {
