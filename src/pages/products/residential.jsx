@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import PageMeta from '../../components/seo/PageMeta';
+import { productSchema } from '../../lib/schema';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
     Zap,
@@ -63,6 +64,20 @@ const productsData = [
     }
 ];
 
+function schemaImage(src) {
+    if (typeof src !== 'string') return undefined;
+    if (src.startsWith('/images/') || src.startsWith('https://')) return src;
+    return undefined;
+}
+
+const residentialProductJsonLd = productsData.map((product) => productSchema({
+    name: product.name,
+    description: product.desc,
+    image: schemaImage(product.imageUrl),
+    category: product.badge,
+    path: '/products/residential',
+}));
+
 export default function LumenPhiProductsSuite() {
     const [selectedProductSlug, setSelectedProductSlug] = useState(null);
     const [activeFaq, setActiveFaq] = useState(0);
@@ -80,6 +95,7 @@ export default function LumenPhiProductsSuite() {
                     { name: 'Products', path: '/products' },
                     { name: 'Residential', path: '/products/residential' },
                 ]}
+                jsonLd={residentialProductJsonLd}
             />
 
             <Header />
