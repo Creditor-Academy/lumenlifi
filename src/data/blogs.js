@@ -8,7 +8,7 @@ const ALL_BLOG_POSTS = [
     "date": "Nov 10, 2026",
     "dateIso": "2026-11-10",
     "title": "Is WiFi 7 Worth the Upgrade? What It Fixes, What It Doesn’t, and Where LiFi Helps",
-    "metaTitle": "Is WiFi 7 Worth the Upgrade? What It Fixes and Doesn’t | Lumen LiFi",
+    "metaTitle": "Is WiFi 7 Worth the Upgrade? What It Fixes | Lumen LiFi",
     "metaDescription": "Is WiFi 7 worth it? See what it improves, what it can’t fix, and where LiFi adds a light-based lane that complements your home network.",
     "metaKeywords": "is WiFi 7 worth it, WiFi 7 upgrade, WiFi 7 vs WiFi 6, WiFi 7 explained, should I upgrade to WiFi 7, WiFi 7 and LiFi, WiFi 7 dead zones, LiFi Lamp, hybrid home network",
     "focusKeyword": "is WiFi 7 worth it",
@@ -647,9 +647,9 @@ const ALL_BLOG_POSTS = [
     date: 'Oct 26, 2026',
     dateIso: '2026-10-26',
     title: 'How to Style an Unused Corner into a Workspace Using the LiFi Lamp',
-    metaTitle: 'How to Style an Unused Corner into a Workspace Using the LiFi Lamp | Lumen LiFi',
+    metaTitle: 'Corner Workspace Setup with the LiFi Lamp | Lumen LiFi',
     metaDescription:
-      'Turn any unused corner into a tidy, connected workspace with the LiFi Lamp. Four simple styling steps covering a shelf, router tray, headphone hook, and task light.',
+      'Turn an unused corner into a tidy, connected workspace with the LiFi Lamp. Four simple styling steps: shelf, router tray, headphone hook and task light.',
     metaKeywords:
       'LiFi desk lamp, LiFi Lamp workspace, corner workspace setup, LiFi home office, Lumen LiFi, LiFi lamp styling, standing desk corner, light-based internet home setup',
     excerpt:
@@ -813,7 +813,7 @@ const ALL_BLOG_POSTS = [
     date: 'Oct 23, 2026',
     dateIso: '2026-10-24',
     title: 'LiFi Myths Debunked: What Actually Is (and Isn’t) True',
-    metaTitle: 'LiFi Myths Debunked: What Actually Is (and Isn’t) True | Lumen LiFi',
+    metaTitle: 'LiFi Myths Debunked: What Is Actually True | Lumen LiFi',
     metaDescription:
       'Separating LiFi fact from fiction: it does not replace WiFi, the room does not have to be dark, and flicker is not visible. See what is actually true.',
     metaKeywords:
@@ -970,7 +970,7 @@ const ALL_BLOG_POSTS = [
     date: 'Oct 22, 2026',
     dateIso: '2026-10-22',
     title: 'LiFi Use Cases That Matter: Gaming, Streaming and More Controlled Connectivity',
-    metaTitle: 'LiFi Use Cases: Gaming, Streaming and Controlled Connectivity | Lumen LiFi',
+    metaTitle: 'LiFi Use Cases: Gaming, Streaming, Private Room | Lumen LiFi',
     metaDescription:
       'Discover where LiFi works best: gaming, streaming, home offices, bedrooms and private spaces. See real use cases and how it pairs with WiFi.',
     metaKeywords:

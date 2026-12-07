@@ -18,6 +18,7 @@ export default function TermsAndConditions() {
         title="Terms & Conditions | Lumen LiFi"
         description="Review the terms and conditions that apply to your use of the Lumen LiFi website, products and services."
         path="/terms-and-conditions"
+        image="/images/hero/wifiandlifi.webp"
         crumbs={[
           { name: 'Home', path: '/' },
           { name: 'Terms & Conditions', path: '/terms-and-conditions' },
