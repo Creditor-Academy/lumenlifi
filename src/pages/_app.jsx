@@ -2,6 +2,7 @@ import localFont from 'next/font/local';
 import Script from 'next/script';
 import '../assets/styles/global.css';
 import JsonLd from '../components/seo/JsonLd';
+import CtaTracking from '../components/common/CtaTracking';
 import { organizationSchema, websiteSchema } from '../lib/schema';
 
 const geist = localFont({
@@ -40,6 +41,7 @@ export default function App({ Component, pageProps }) {
           '@graph': [organizationSchema, websiteSchema],
         }}
       />
+      <CtaTracking />
       <Component {...pageProps} />
     </div>
   );
