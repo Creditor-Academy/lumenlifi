@@ -14,6 +14,12 @@ export const organizationSchema = {
     url: 'https://lifilumen.com/brand/logo.webp',
   },
   email: 'rupali@lifilumen.com',
+  contactPoint: {
+    '@type': 'ContactPoint',
+    contactType: 'customer support',
+    email: 'rupali@lifilumen.com',
+    availableLanguage: ['English'],
+  },
   sameAs: [
     'https://www.facebook.com/lumenlifi/',
     'https://www.instagram.com/lumenlifi/',
@@ -77,6 +83,7 @@ export function blogPostingSchema(post) {
     headline: post.title,
     description: post.metaDescription,
     datePublished: post.dateIso,
+    dateModified: post.dateModifiedIso || post.dateIso,
     author: { '@type': 'Organization', '@id': ORG_ID, name: 'Lumen LiFi' },
     publisher: { '@id': ORG_ID },
     mainEntityOfPage: url,

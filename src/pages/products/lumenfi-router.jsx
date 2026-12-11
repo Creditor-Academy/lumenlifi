@@ -12,7 +12,7 @@ export default function LumenFiRouterPage() {
     <div className="relative min-h-screen overflow-x-clip lumen-page-bg text-[var(--lumen-navy)] antialiased">
       <PageMeta
         title="LumenFi 3-in-1 Router | Wi-Fi 7 and LiFi | Lumen LiFi"
-        description="Meet the LumenFi 3-in-1 Router: Wi-Fi 7 convenience, High-Speed Internet Li-Fi security, and DePIN tokenization that pays you for your bandwidth—all in one connectivity hub."
+        description="Meet the LumenFi 3-in-1 Router: Wi-Fi 7 convenience, High-Speed Internet Li-Fi security, and DePIN tokenization that pays you for your bandwidth—all in one hub."
         path="/products/lumenfi-router"
         image="/images/lifi_wifi/lifi_wifi.webp"
         noindex
