@@ -1,7 +1,200 @@
 const PRE_ORDER_URL =
   'https://app.tilled.com/pay/cs_8WrwuiIiMrBieL21ZoLNZ#fidkdWxabmB8Jz8ndW5aR1d1bkgwdTxVYlNhd2tzbjFDMU8xNmZ2TE9WYDNTQEZjRjBkcF9UfH83fEpwSUl1Z2dMbDI8TWlHR2FPUTRsfEx9SFVSYElIdV82b0BWTzRLQDFkTXQzZkJ2UlIzNEg2MX9xTCcpJ2RmZmpwa3FabGEnPydkZmZxWkJpQmlWS1Z3bEtoPHJQMnFwfXJqYScpJ2RmZmpwa3Faa2RoYCc%2FJ0xodWB3bHBoJUJ3anB1J3g%3D';
 
-export const BLOG_POSTS = [
+const ALL_BLOG_POSTS = [
+  {
+    "slug": "what-is-lifi-technology-how-it-works",
+    "category": "Basics",
+    "date": "Dec 8, 2026",
+    "dateIso": "2026-12-08",
+    "title": "What is LiFi Technology? How Light-Based Wireless Internet Works in 2026",
+    "metaTitle": "What is LiFi Technology? How Light-Based Internet Works (2026 Guide)",
+    "metaDescription": "Discover how LiFi technology delivers secure, ultra-fast wireless internet using light waves. Learn the mechanics, LiFi vs. WiFi differences, and enterprise use cases.",
+    "metaKeywords": "LiFi technology, lifilumen.com, high-speed wireless internet, LiFi vs WiFi, optical wireless communication",
+    "focusKeyword": "LiFi technology",
+    "excerpt": "The demand for high-bandwidth, secure, and interference-free wireless connectivity has pushed traditional radio frequency networks to their limits. Enter LiFi (Light Fidelity)—a cutting-edge optical wireless communication technology that transforms conventional illumination systems into gigabit-speed network access points.",
+    "readTime": "6 min read",
+    "image": "/images/blog/what-is-lifi-technology-how-it-works.webp",
+    "imageAlt": "Modern commercial office ceiling featuring embedded Lumen LiFi LED luminaires transmitting optical data streams to work desks.",
+    "sections": [
+      {
+        "type": "p",
+        "text": "The demand for high-bandwidth, secure, and interference-free wireless connectivity has pushed traditional radio frequency networks to their limits. With billions of connected Internet of Things (IoT) devices, high-density corporate environments, and escalating cybersecurity threats, standard radio frequency infrastructures face unprecedented congestion."
+      },
+      {
+        "type": "p",
+        "text": "Enter LiFi (Light Fidelity)—a cutting-edge optical wireless communication technology that transforms conventional illumination systems into gigabit-speed network access points."
+      },
+      {
+        "type": "h2",
+        "text": "1. Introduction to LiFi: Connectivity via the Light Spectrum"
+      },
+      {
+        "type": "p",
+        "text": "LiFi, short for Light Fidelity, is a high-speed, bidirectional, and fully networked wireless communication technology that utilizes light waves rather than radio frequencies to transmit data. First introduced by Professor Harald Haas, LiFi forms a vital branch of optical wireless communication (OWC)."
+      },
+      {
+        "type": "p",
+        "text": "Traditional Wi-Fi, cellular networks (4G/5G), and Bluetooth operate within a crowded, regulated segment of the radio frequency (RF) spectrum. In contrast, LiFi harnesses the electromagnetic spectrum's visible light, infrared, and near-ultraviolet frequencies."
+      },
+      {
+        "type": "p",
+        "text": "The visible light spectrum alone provides roughly 1,000 times greater bandwidth than the entire radio frequency spectrum. By modulating light waves emitted by specialized solid-state luminaires, LiFi achieves wireless data transmission that circumvents the bottlenecks, latency spikes, and signal saturation increasingly found in traditional wireless local area networks (WLANs)."
+      },
+      {
+        "type": "h2",
+        "text": "2. How LiFi Technology Works"
+      },
+      {
+        "type": "p",
+        "text": "LiFi functions through rapid, subtle optical modulation that transmits digital information cleanly without flickering perceptible to the human eye. The architecture relies on three primary components: an LED transmitter, an optical photodetector receiver, and a bidirectional communication engine."
+      },
+      {
+        "type": "h3",
+        "text": "The LED Transmitter"
+      },
+      {
+        "type": "p",
+        "text": "The communication pipeline begins at the transmitter, which consists of an enterprise LED luminaire equipped with a dedicated signal processing unit (modem). Incoming digital network data is processed and converted into electronic signals that modulate the light output. By switching the light emitting diodes on and off at nanosecond speeds, the light fixture encodes digital 1s and 0s directly into photon beams. Because these variations occur millions to billions of times per second, the human eye perceives only constant illumination."
+      },
+      {
+        "type": "h3",
+        "text": "The Photodetector Receiver"
+      },
+      {
+        "type": "p",
+        "text": "At the destination endpoint (such as a laptop, tablet, or industrial sensor), an optical receiver equipped with a photodetector captures the incoming light beam. The photodiode instantly converts the incoming optical pulses back into an electrical current. An integrated signal processor then amplifies, filters, and demodulates the signal, converting it back into standard binary network packets accessible by the operating system."
+      },
+      {
+        "type": "h3",
+        "text": "Full Bidirectional Communication"
+      },
+      {
+        "type": "p",
+        "text": "High-speed wireless internet requires both downstream and upstream traffic. While visible white light is commonly deployed for the downlink (ceiling to client), the uplink (client to ceiling) typically utilizes invisible infrared light. This setup prevents distracting upward-facing glare from portable devices toward users while ensuring low-latency, full-duplex communication."
+      },
+      {
+        "type": "h2",
+        "text": "3. LiFi vs. WiFi: Key Differences"
+      },
+      {
+        "type": "p",
+        "text": "While both technologies offer high-speed wireless connectivity, their physical mediums yield fundamentally distinct operational characteristics."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Feature",
+          "LiFi (Light Fidelity)",
+          "WiFi (Radio Frequency)"
+        ],
+        "rows": [
+          [
+            "Transmission Medium",
+            "Light waves (Visible & Infrared)",
+            "Radio frequency spectrum (2.4 GHz, 5 GHz, 6 GHz)"
+          ],
+          [
+            "Data Transfer Speeds",
+            "Ultra-high speeds exceeding 1 Gbps to 100+ Gbps in testing",
+            "Standard 100 Mbps to multi-gigabit (subject to band congestion)"
+          ],
+          [
+            "Physical Security",
+            "Cannot pass through opaque walls; physically bounded by room",
+            "Penetrates walls; susceptible to passive eavesdropping/sniffing outside boundaries"
+          ],
+          [
+            "Interference",
+            "Immune to electromagnetic interference (EMI)",
+            "Highly susceptible to RF noise, microwave interference, and dense client overlap"
+          ],
+          [
+            "Coverage Profile",
+            "Localized beam coverage (zero cross-room co-channel degradation)",
+            "Wide, multi-room broadcast profile"
+          ],
+          [
+            "Latency",
+            "Sub-millisecond optical physical layer latency",
+            "Variable latency dependent on RF contention and channel utilization"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Speed and Bandwidth Capacity"
+      },
+      {
+        "type": "p",
+        "text": "The optical spectrum provides vast, unlicensed bandwidth. As radio frequency bands become oversaturated with mobile devices and smart building equipment, LiFi offers a clean pipeline capable of handling data rates well past current enterprise throughput caps."
+      },
+      {
+        "type": "h3",
+        "text": "Uncompromising Physical Security"
+      },
+      {
+        "type": "p",
+        "text": "Radio frequencies effortlessly travel through drywall, glass, and exterior perimeter walls, exposing enterprise communications to off-premise packet sniffing and man-in-the-middle attacks. LiFi signals are fundamentally stopped by opaque barriers. If a threat actor cannot see the light, they cannot access or intercept the data stream, establishing a secure physical air-gap by default."
+      },
+      {
+        "type": "h3",
+        "text": "Immunity to Electromagnetic Interference (EMI)"
+      },
+      {
+        "type": "p",
+        "text": "Hospitals, factory floors, and aircraft cockpits operate delicate electrical instruments that require strict radio silence. Because LiFi utilizes optical photon modulation, it produces zero electromagnetic interference, permitting high-speed wireless networking in environments where RF broadcasts are prohibited."
+      },
+      {
+        "type": "h2",
+        "text": "4. Real-World Applications of LiFi"
+      },
+      {
+        "type": "h3",
+        "text": "Commercial Offices and Smart Buildings"
+      },
+      {
+        "type": "p",
+        "text": "Modern open-plan offices frequently suffer from degraded Wi-Fi performance due to device density. LiFi integrates cleanly into desk lighting and meeting room fixtures, granting each workstation dedicated bandwidth without competing for shared radio channels."
+      },
+      {
+        "type": "h3",
+        "text": "Healthcare Facilities and Hospitals"
+      },
+      {
+        "type": "p",
+        "text": "Medical equipment such as MRI scanners, robotic surgical suites, and patient telemetry monitors can be sensitive to RF waves. LiFi enables safe, gigabit wireless networking throughout surgical operating theaters, intensive care units, and imaging wards without endangering vital diagnostic tools."
+      },
+      {
+        "type": "h3",
+        "text": "Education and Campus Facilities"
+      },
+      {
+        "type": "p",
+        "text": "Auditoriums and lecture halls house hundreds of students simultaneously connecting laptops and mobile devices. Equipping campus illumination fixtures with LiFi offloads network congestion from the local Wi-Fi infrastructure, providing low-latency access for multimedia research and interactive learning platforms."
+      },
+      {
+        "type": "h3",
+        "text": "Aviation, Defense, and Sensitive Environments"
+      },
+      {
+        "type": "p",
+        "text": "In defense settings, command centers, and secure compartmentalized information facilities (SCIFs), radio signals represent an unacceptable eavesdropping liability. LiFi offers high-throughput networking completely contained within physical meeting spaces. Similarly, commercial aircraft cabins leverage LiFi to supply seatback entertainment and passenger connectivity while reducing heavy copper network wiring and eliminating RF interference with avionics."
+      },
+      {
+        "type": "h2",
+        "text": "5. Embrace Next-Generation Optical Connectivity"
+      },
+      {
+        "type": "p",
+        "text": "The future of high-speed wireless connectivity is optical. By augmenting legacy radio frequency networks with high-density, secure light communications, modern organizations can future-proof their network architectures against congestion and physical-layer cyber threats."
+      },
+      {
+        "type": "p",
+        "text": "Discover commercial-grade optical wireless solutions tailored to your infrastructure. Visit [Lumen LiFi](https://lifilumen.com/) to explore our end-to-end enterprise hardware, optical transceivers, and commercial deployments."
+      }
+    ]
+  },
   {
     "slug": "is-wifi-7-worth-the-upgrade",
     "category": "Product Guide",
@@ -247,7 +440,7 @@ export const BLOG_POSTS = [
     date: 'Nov 6, 2026',
     dateIso: '2026-11-07',
     title: 'WiFi 7 and LiFi in One Lamp: How It Works',
-    metaTitle: 'WiFi 7 and LiFi in One Lamp: How It Works',
+    metaTitle: 'WiFi 7 and LiFi in One Lamp: How It Works | Lumen LiFi',
     metaDescription:
       'What does a dual-connectivity lamp do? See how WiFi 7 coverage and LiFi light-based internet work together in one LiFi Lamp, and who it suits.',
     metaKeywords:
@@ -664,7 +857,7 @@ export const BLOG_POSTS = [
       },
       {
         type: 'p',
-        text: 'A LiFi Lamp can change that. It lights the room and carries your connection, which means one piece in the corner can anchor a small, tidy workspace. This guide from [Lumen LiFi](/) walks through the corner-to-desk idea in four styling steps, plus tips on cables, lighting, and what to add yourself. If you are new to the technology, start with [What Is LiFi?](/blogs/what-is-lifi).',
+        text: 'A LiFi Lamp can change that. It lights the room and carries your connection, which means one piece in the corner can anchor a small, tidy workspace. This guide from [Lumen LiFi](/) walks through the corner-to-desk idea in four styling steps, plus tips on cables, lighting, and what to add yourself. If you are new to the technology, start with [What Is LiFi?](/what-is-lifi).',
       },
       { type: 'h2', text: 'The corner-to-desk idea' },
       {
@@ -813,7 +1006,7 @@ export const BLOG_POSTS = [
     date: 'Oct 23, 2026',
     dateIso: '2026-10-24',
     title: 'LiFi Myths Debunked: What Actually Is (and Isn’t) True',
-    metaTitle: 'LiFi Myths Debunked: What Actually Is (and Isn’t) True',
+    metaTitle: 'LiFi Myths Debunked: What Actually Is (and Isn’t) True | Lumen LiFi',
     metaDescription:
       'Separating LiFi fact from fiction: it does not replace WiFi, the room does not have to be dark, and flicker is not visible. See what is actually true.',
     metaKeywords:
@@ -830,7 +1023,7 @@ export const BLOG_POSTS = [
       },
       {
         type: 'p',
-        text: 'This guide from [Lumen LiFi](/) sorts the common myths from the facts, so you can decide whether LiFi makes sense for your space. If you are new to the idea, [What Is LiFi?](/blogs/what-is-lifi) is a good place to start.',
+        text: 'This guide from [Lumen LiFi](/) sorts the common myths from the facts, so you can decide whether LiFi makes sense for your space. If you are new to the idea, [What Is LiFi?](/what-is-lifi) is a good place to start.',
       },
       { type: 'h2', text: 'Myth 1: “LiFi will replace WiFi”' },
       {
@@ -970,7 +1163,7 @@ export const BLOG_POSTS = [
     date: 'Oct 22, 2026',
     dateIso: '2026-10-22',
     title: 'LiFi Use Cases That Matter: Gaming, Streaming and More Controlled Connectivity',
-    metaTitle: 'LiFi Use Cases: Gaming, Streaming and Controlled Connectivity',
+    metaTitle: 'LiFi Use Cases: Gaming, Streaming and Controlled Connectivity | Lumen LiFi',
     metaDescription:
       'Discover where LiFi works best: gaming, streaming, home offices, bedrooms and private spaces. See real use cases and how it pairs with WiFi.',
     metaKeywords:
@@ -988,7 +1181,7 @@ export const BLOG_POSTS = [
       },
       {
         type: 'p',
-        text: 'This guide from [Lumen LiFi](/) walks through the use cases where that matters most, from gaming and streaming to home offices, bedrooms, and shared spaces. If you are new to the technology, start with [What Is LiFi?](/blogs/what-is-lifi) and then come back.',
+        text: 'This guide from [Lumen LiFi](/) walks through the use cases where that matters most, from gaming and streaming to home offices, bedrooms, and shared spaces. If you are new to the technology, start with [What Is LiFi?](/what-is-lifi) and then come back.',
       },
       { type: 'h2', text: 'Where LiFi fits best' },
       {
@@ -1175,7 +1368,7 @@ export const BLOG_POSTS = [
     sections: [
       {
         type: 'p',
-        text: "A light bulb's job has always been simple: turn electricity into light so you can see. [LiFi](/blogs/what-is-lifi) gives it a second job: turning electricity into patterns of light so your devices can connect to the internet. No new wiring, no new bulb shape, just a very fast, very precise flicker doing double duty.",
+        text: "A light bulb's job has always been simple: turn electricity into light so you can see. [LiFi](/what-is-lifi) gives it a second job: turning electricity into patterns of light so your devices can connect to the internet. No new wiring, no new bulb shape, just a very fast, very precise flicker doing double duty.",
       },
       {
         type: 'p',
@@ -2479,6 +2672,8 @@ export const BLOG_POSTS = [
     ]
   },
 ];
+
+export const BLOG_POSTS = ALL_BLOG_POSTS.filter((post) => post.slug !== 'what-is-lifi');
 
 export function getPostBySlug(slug) {
   return BLOG_POSTS.find((post) => post.slug === slug) || null;
