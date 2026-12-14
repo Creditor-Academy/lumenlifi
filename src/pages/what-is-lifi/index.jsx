@@ -11,7 +11,7 @@ export default function WhatIsLiFiPage() {
   return (
     <div className="flex min-h-screen flex-col overflow-x-clip bg-white antialiased font-sans text-[#0D2240]">
       <PageMeta
-        title="What Is LiFi? | Light Fidelity Technology Explained | Lumen LiFi"
+        title="What Is LiFi? Light Fidelity Explained | Lumen LiFi"
         description="Learn what LiFi (Light Fidelity) is, how it sends data using light, and how it compares to Wi-Fi in speed, security and reliability."
         path="/what-is-lifi"
         image="/images/about/about_L.webp"

@@ -1021,7 +1021,7 @@ export default function AcademyPage() {
         title="LiFi Academy | Courses & Learning Resources | Lumen LiFi"
         description="Learn LiFi with Lumen LiFi Academy. Guides, tutorials and learning resources on light-based wireless communication for beginners and professionals."
         path="/Academy"
-        image="/brand/logo.webp"
+        image="/images/academy/autoTransport.webp"
         crumbs={[
           { name: 'Home', path: '/' },
           { name: 'Academy', path: '/Academy' },

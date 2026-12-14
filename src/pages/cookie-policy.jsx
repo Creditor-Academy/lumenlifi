@@ -18,6 +18,7 @@ export default function CookiePolicy() {
         title="Cookie Policy | Lumen LiFi"
         description="Learn how Lumen LiFi uses cookies and similar technologies, and how you can manage your cookie preferences."
         path="/cookie-policy"
+        image="/images/hero/wifiandlifi.webp"
         crumbs={[
           { name: 'Home', path: '/' },
           { name: 'Cookie Policy', path: '/cookie-policy' },

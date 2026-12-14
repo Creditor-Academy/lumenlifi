@@ -18,6 +18,7 @@ export default function PrivacyPolicy() {
         title="Privacy Policy | Lumen LiFi"
         description="Read how Lumen LiFi collects, uses and protects your personal data when you visit our website or use our products and services."
         path="/privacy-policy"
+        image="/images/hero/wifiandlifi.webp"
         crumbs={[
           { name: 'Home', path: '/' },
           { name: 'Privacy Policy', path: '/privacy-policy' },
