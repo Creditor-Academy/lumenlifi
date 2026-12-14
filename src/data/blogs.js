@@ -840,7 +840,7 @@ const ALL_BLOG_POSTS = [
     date: 'Oct 26, 2026',
     dateIso: '2026-10-26',
     title: 'How to Style an Unused Corner into a Workspace Using the LiFi Lamp',
-    metaTitle: 'How to Style an Unused Corner into a Workspace Using the LiFi Lamp | Lumen LiFi',
+    metaTitle: 'Turn a Spare Corner into a LiFi Lamp Workspace | Lumen LiFi',
     metaDescription:
       'Turn any unused corner into a tidy, connected workspace with the LiFi Lamp. Four simple styling steps covering a shelf, router tray, headphone hook, and task light.',
     metaKeywords:
@@ -1163,7 +1163,7 @@ const ALL_BLOG_POSTS = [
     date: 'Oct 22, 2026',
     dateIso: '2026-10-22',
     title: 'LiFi Use Cases That Matter: Gaming, Streaming and More Controlled Connectivity',
-    metaTitle: 'LiFi Use Cases: Gaming, Streaming and Controlled Connectivity | Lumen LiFi',
+    metaTitle: 'LiFi for Gaming & Streaming: Use Cases | Lumen LiFi',
     metaDescription:
       'Discover where LiFi works best: gaming, streaming, home offices, bedrooms and private spaces. See real use cases and how it pairs with WiFi.',
     metaKeywords:
