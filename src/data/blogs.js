@@ -3,6 +3,295 @@ const PRE_ORDER_URL =
 
 const ALL_BLOG_POSTS = [
   {
+    "slug": "why-office-wifi-struggles-in-modern-workplaces",
+    "category": "Office Connectivity",
+    "date": "Dec 19, 2026",
+    "dateIso": "2026-12-19",
+    "title": "Why Traditional Office Wi-Fi Struggles in Modern Workplaces",
+    "metaTitle": "Why Office Wi-Fi Struggles in Modern Workplaces | Lumen LiFi",
+    "metaDescription": "Learn why office Wi-Fi slows down in modern workplaces, from dead zones to congestion, and how LiFi can work alongside Wi-Fi in key rooms.",
+    "metaKeywords": "office Wi-Fi, office connectivity, Wi-Fi congestion, LiFi for offices, Lumen LiFi, workplace Wi-Fi problems",
+    "focusKeyword": "office Wi-Fi",
+    "excerpt": "A good office connection is easy to ignore until it fails. A video call freezes, a shared file will not open, or a laptop drops off the network just as a client joins the meeting.",
+    "readTime": "7 min read",
+    "image": "/images/blog/why-office-wifi-struggles-in-modern-workplaces.webp",
+    "imageAlt": "Three office desks with laptops lit by ceiling LiFi lights, next to the blog title on office Wi-Fi problems",
+    "sections": [
+      {
+        "type": "p",
+        "text": "A good office connection is easy to ignore until it fails. A video call freezes, a shared file will not open, or a laptop drops off the network just as a client joins the meeting. For most teams, work now depends on the network as much as it depends on power and lighting."
+      },
+      {
+        "type": "p",
+        "text": "This guide from [Lumen LiFi](/) explains why traditional office Wi-Fi often struggles in modern workplaces, what businesses actually need from their connectivity, and where a light-based connection can work alongside existing Wi-Fi. If you are new to the technology, start with [What Is LiFi?](/what-is-lifi)."
+      },
+      {
+        "type": "h2",
+        "text": "Why office connectivity matters"
+      },
+      {
+        "type": "p",
+        "text": "The modern office runs on connected tools: cloud software, video meetings, shared drives, VoIP calls, laptops, phones, tablets, printers and smart devices. Many employees carry two or three devices each, and they move between desks, meeting rooms and shared spaces during the day."
+      },
+      {
+        "type": "p",
+        "text": "When the network works, nobody notices it. When it does not, the effects show up quickly:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Meetings start late or end badly.",
+          "People lose time waiting for files to load or sync.",
+          "Teams switch to mobile hotspots, which adds cost and security questions.",
+          "Frustration builds, especially in hybrid teams that rely on video to stay connected."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The real question for most businesses is not “how fast is our Wi-Fi?” but “how steady is it, in every room, at the busiest time of day?”"
+      },
+      {
+        "type": "h2",
+        "text": "Common Wi-Fi problems in modern offices"
+      },
+      {
+        "type": "p",
+        "text": "Traditional office Wi-Fi uses radio waves. Radio is flexible and covers a lot of space, which is why it became the standard. It also has built-in limits that show up in busy offices."
+      },
+      {
+        "type": "p",
+        "text": "Weak signal in some areas. Walls, glass, lifts, pillars, kitchens and storage rooms can all weaken a radio signal. A meeting room at the far end of the floor may have a much weaker connection than the desk next to the router."
+      },
+      {
+        "type": "p",
+        "text": "Dead zones and uneven coverage. One access point cannot serve a whole floor evenly. Adding more access points helps, but it needs careful planning, and coverage can still vary from room to room."
+      },
+      {
+        "type": "p",
+        "text": "Interference. Wi-Fi shares the airwaves with neighbouring networks, Bluetooth devices, wireless peripherals and other equipment. In shared buildings, many offices compete for the same channels."
+      },
+      {
+        "type": "p",
+        "text": "Performance in large offices. Open-plan floors, multiple storeys and multi-tenant buildings need more access points, more channel planning and more ongoing management. Small settings issues can affect performance for many people at once."
+      },
+      {
+        "type": "p",
+        "text": "Security and connectivity challenges. Radio signals do not stop at the office wall. They can reach corridors, other floors and the street. Strong passwords, network segmentation and regular updates are essential, and managing them across many devices and guests takes effort."
+      },
+      {
+        "type": "p",
+        "text": "These are common reasons why office Wi-Fi feels inconsistent. The exact causes differ in every building, so a proper site assessment is always the best starting point."
+      },
+      {
+        "type": "h2",
+        "text": "How network congestion affects productivity"
+      },
+      {
+        "type": "p",
+        "text": "Wi-Fi is a shared medium. Devices connected to the same access point take turns using the same airtime. When a few devices are connected, this works well. When dozens connect at once, each device waits longer for its turn."
+      },
+      {
+        "type": "p",
+        "text": "This matters most at predictable moments:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Start of the day, when everyone logs in, syncs email and opens cloud tools.",
+          "Meeting-heavy hours, when many people join video calls at the same time.",
+          "All-hands sessions and training days, when large groups connect in one room.",
+          "Shared spaces such as cafeterias, lounges and conference rooms, where devices gather."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Video meetings feel it first"
+      },
+      {
+        "type": "p",
+        "text": "Video calls are very sensitive to delays and unstable connections. A call that is slow to react, shows a frozen picture or drops people out costs more than a few seconds. It breaks the flow of a conversation, and teams end up repeating themselves or rescheduling."
+      },
+      {
+        "type": "h3",
+        "text": "The hidden cost of “almost working”"
+      },
+      {
+        "type": "p",
+        "text": "Most network problems do not mean the network is down. They mean it is slow or unreliable some of the time, which is harder to diagnose and easier to live with. Small delays repeated across a team, every day, add up to real lost time and real frustration, even though nobody can point to a single outage."
+      },
+      {
+        "type": "p",
+        "text": "Newer Wi-Fi standards such as Wi-Fi 6, 6E and Wi-Fi 7 are designed to handle crowded networks better, and for many offices an upgrade is worthwhile. But radio spectrum is still shared, and walls and distance still matter. We cover this in more detail in [Is WiFi 7 Worth the Upgrade?](/blogs/is-wifi-7-worth-the-upgrade)."
+      },
+      {
+        "type": "h2",
+        "text": "What is LiFi technology?"
+      },
+      {
+        "type": "p",
+        "text": "LiFi, short for Light Fidelity, is a wireless technology that uses light instead of radio waves to carry data. A LiFi-enabled light switches its LED on and off millions of times per second, far too fast for the human eye to notice, and a small receiver turns those changes back into data. To people in the room, the light simply looks steady, like any normal light."
+      },
+      {
+        "type": "p",
+        "text": "Two things make LiFi different from Wi-Fi:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "It uses a different part of the spectrum. Light does not compete with radio airwaves, so it does not add to Wi-Fi congestion.",
+          "It stays in the room. Light does not pass through solid walls, so the signal is naturally contained where the light is."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "To learn more about the basics, read [How Does a Light Bulb Send Internet Data?](/blogs/how-does-a-light-bulb-send-internet-data) or visit the [Lumen LiFi Academy](/Academy)."
+      },
+      {
+        "type": "h2",
+        "text": "How LiFi can complement office Wi-Fi"
+      },
+      {
+        "type": "p",
+        "text": "LiFi is not meant to replace Wi-Fi. Wi-Fi is still the best way to cover a whole floor, support moving devices and connect phones, tablets and other devices that do not have a LiFi receiver."
+      },
+      {
+        "type": "p",
+        "text": "Instead, LiFi can add a second, light-based lane in the places where Wi-Fi is under the most pressure. In a hybrid setup:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Wi-Fi covers the whole office and serves mobile and Wi-Fi-only devices.",
+          "LiFi provides a dedicated connection in selected rooms or zones, such as meeting rooms, focus areas or fixed workstations.",
+          "Devices use whichever connection suits the moment."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "When heavy users move to a light-based lane, less traffic competes for the shared radio airwaves, which leaves more Wi-Fi capacity for everyone else. This is the same idea behind our message: your connection, your choice."
+      },
+      {
+        "type": "h3",
+        "text": "Where it could fit in an office"
+      },
+      {
+        "type": "p",
+        "text": "These are examples of spaces where a room-level, light-based connection may be worth exploring, depending on the specific site and the equipment used:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Meeting and conference rooms with frequent video calls",
+          "Fixed desks for teams that handle large files",
+          "Private rooms for sensitive conversations or work",
+          "Training rooms or busy shared spaces"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Benefits and practical considerations"
+      },
+      {
+        "type": "h3",
+        "text": "Potential benefits"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Less competition for airwaves. Moving selected traffic to light can ease pressure on Wi-Fi.",
+          "Room-level steadiness. A dedicated lane for a desk or meeting room does not share airtime with the rest of the floor.",
+          "Privacy in a single room. Because light does not pass through solid walls, the signal is physically contained in the space.",
+          "Works with what you have. LiFi is designed to sit alongside existing Wi-Fi, so it does not require replacing your whole network."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Practical considerations"
+      },
+      {
+        "type": "p",
+        "text": "LiFi has its own limits, and a good decision weighs both sides:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "It works room by room. It adds coverage in selected spaces and does not replace Wi-Fi across the whole building.",
+          "It needs a reasonably clear path. The light and the receiver need to “see” each other, so layout, furniture and device position matter.",
+          "It needs a compatible receiver. Devices need a LiFi receiver to use the light connection.",
+          "Planning matters. As with any network upgrade, the best results come from assessing your space, your devices and your usage first."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "A quick checklist for office managers"
+      },
+      {
+        "type": "p",
+        "text": "Before changing anything, check:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Where are the problem areas? Are they specific rooms, or the whole floor at busy times?",
+          "When do problems happen? Peak hours often point to congestion, while one location points to coverage.",
+          "Which devices are affected? Older devices may not benefit from newer Wi-Fi standards.",
+          "What is your internet plan? A slow connection into the building cannot be fixed by better Wi-Fi inside it.",
+          "How is your Wi-Fi set up? Access point placement and channel settings can make a big difference.",
+          "Which spaces matter most? Meeting rooms, client areas and private rooms are often the best places to start."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Conclusion"
+      },
+      {
+        "type": "p",
+        "text": "Traditional office Wi-Fi has carried workplaces for years, but modern offices put it under more pressure than ever: more devices, more video, larger floors and more expectation that everything simply works. Weak signals, congestion and interference are not signs of bad management. They are the natural limits of a shared radio network."
+      },
+      {
+        "type": "p",
+        "text": "LiFi does not replace Wi-Fi, and it is not the answer for every space. But as a complement, it can add a steadier, more private light-based lane in the rooms where connection quality matters most, while Wi-Fi keeps covering the rest of the office."
+      },
+      {
+        "type": "p",
+        "text": "If you are exploring how light-based connectivity could fit your workplace, we would be glad to talk. [Contact the Lumen LiFi team](/contact) to discuss your office, or [explore Lumen LiFi](/) to learn more about how it works."
+      },
+      {
+        "type": "h2",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "1. Why does office Wi-Fi get slow when many people are connected?",
+            "a": "Wi-Fi is a shared medium, so devices on the same access point take turns using the same airtime. The more devices that connect, especially to video calls and cloud tools, the longer each one may wait."
+          },
+          {
+            "q": "2. Why is the Wi-Fi signal weak in some parts of my office?",
+            "a": "Walls, glass, lifts, pillars and distance from the access point can all weaken radio signals. Access point placement and the layout of the floor often matter as much as the equipment itself."
+          },
+          {
+            "q": "3. Can LiFi replace office Wi-Fi?",
+            "a": "No. LiFi works room by room and needs a reasonably clear path between the light and the receiver, so Wi-Fi remains the backbone for whole-office coverage. LiFi is designed to work alongside it."
+          },
+          {
+            "q": "4. Does LiFi interfere with Wi-Fi?",
+            "a": "No, LiFi uses light, not radio waves, so it uses a different part of the spectrum than Wi-Fi."
+          },
+          {
+            "q": "5. Where should a business start if it wants to improve its office connectivity?",
+            "a": "Start by identifying where and when problems happen. A site assessment of coverage, access point placement, device types and peak usage will show whether the fix is better Wi-Fi setup, a Wi-Fi upgrade, or a light-based lane in selected rooms."
+          }
+        ]
+      },
+      // {
+      //   "type": "p",
+      //   "text": "[All blogs](/blogs)"
+      // }
+    ]
+  },
+  {
     "slug": "what-is-lifi-technology-how-it-works",
     "category": "Basics",
     "date": "Dec 8, 2026",
