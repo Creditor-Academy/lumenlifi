@@ -490,8 +490,8 @@ const ALL_BLOG_POSTS = [
     "date": "Nov 10, 2026",
     "dateIso": "2026-11-10",
     "title": "Is WiFi 7 Worth the Upgrade? What It Fixes, What It Doesn’t, and Where LiFi Helps",
-    "metaTitle": "Is WiFi 7 Worth the Upgrade? What It Fixes and Doesn’t | Lumen LiFi",
-    "metaDescription": "Is WiFi 7 worth it? See what it improves, what it can’t fix, and where LiFi adds a light-based lane that complements your home network.",
+    "metaTitle": "Is WiFi 7 Worth It? Who Should Upgrade in 2026",
+    "metaDescription": "Is WiFi 7 worth upgrading to? It depends on your devices, internet plan and home layout. See what it fixes, what it won’t, and a quick checklist.",
     "metaKeywords": "is WiFi 7 worth it, WiFi 7 upgrade, WiFi 7 vs WiFi 6, WiFi 7 explained, should I upgrade to WiFi 7, WiFi 7 and LiFi, WiFi 7 dead zones, LiFi Lamp, hybrid home network",
     "focusKeyword": "is WiFi 7 worth it",
     "excerpt": "Every few years a new WiFi generation arrives with big promises. WiFi 7 is the latest. Here is what it improves, what it cannot fix, and where LiFi adds a dedicated light-based lane.",
@@ -1644,9 +1644,9 @@ const ALL_BLOG_POSTS = [
     date: 'Oct 5, 2026',
     dateIso: '2026-10-05',
     title: 'How Does a Light Bulb Send Internet Data?',
-    metaTitle: 'How Does a Light Bulb Send Internet Data? | Lumen LiFi',
+    metaTitle: 'How Does LiFi Work? How a Light Bulb Sends Internet',
     metaDescription:
-      "Curious how a light bulb sends internet data? Here's the plain-English science behind LiFi: modulation, photodiodes, and light-speed connectivity.",
+      "A light bulb flickers millions of times a second to send data. See how LiFi works in 3 steps, why you can’t see it and what you need at home.",
     metaKeywords:
       'how does LiFi work, light bulb internet data, LiFi modulation, LiFi photodiode, LiFi science explained, how LiFi sends data',
     excerpt:
