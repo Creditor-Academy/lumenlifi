@@ -19,6 +19,18 @@ const utilityLinks = [
   // { label: 'Resources', href: '/Academy' },
 ];
 
+const guideLinks = [
+  { label: 'What is LiFi?', href: '/what-is-lifi' },
+  { label: 'Is WiFi 7 worth the upgrade?', href: '/blogs/is-wifi-7-worth-the-upgrade' },
+  { label: 'How LiFi sends data', href: '/blogs/how-does-a-light-bulb-send-internet-data' },
+  { label: 'LiFi myths debunked', href: '/blogs/lifi-myths-debunked' },
+];
+
+const guideLinkStyle = {
+  fontFamily: 'var(--font-inter, Inter), ui-sans-serif, system-ui, sans-serif',
+  fontWeight: 400,
+};
+
 export default function Footer() {
   return (
     <footer className="w-full bg-[#161C3B]">
@@ -98,7 +110,7 @@ export default function Footer() {
         </div>
 
         {/* Right — USA + partnership + social */}
-        <div className="flex flex-col justify-between gap-12 px-8 py-10 sm:px-12 sm:py-14 lg:col-span-3">
+        <div className="order-5 flex flex-col justify-between gap-12 px-8 py-10 sm:px-12 sm:py-14 lg:order-none lg:col-span-3">
           <div className="flex items-start gap-3">
             <span
               className="mt-0.5 inline-flex h-6 w-9 shrink-0 overflow-hidden rounded-[2px] border border-white/20 shadow-sm"
@@ -187,6 +199,28 @@ export default function Footer() {
               </a>
             </div>
           </div>
+        </div>
+
+        <div className="order-4 flex flex-col gap-4 border-b border-white/10 px-8 py-10 sm:px-12 sm:py-12 lg:order-none lg:col-span-12 lg:flex-row lg:flex-wrap lg:items-baseline lg:gap-x-10 lg:gap-y-4 lg:border-b-0 lg:border-t lg:py-8">
+          <p
+            className="!m-0 !text-[10px] !font-normal uppercase tracking-[0.16em] text-neutral-400 sm:!text-[11px]"
+            style={guideLinkStyle}
+          >
+            Guides
+          </p>
+          <ul className="flex list-none flex-col gap-3 p-0 lg:flex-row lg:flex-wrap lg:gap-x-8 lg:gap-y-3">
+            {guideLinks.map((item) => (
+              <li key={item.href}>
+                <Link
+                  href={item.href}
+                  className="!text-[10px] !font-normal uppercase tracking-[0.16em] text-white transition-opacity hover:opacity-70 sm:!text-[11px]"
+                  style={guideLinkStyle}
+                >
+                  {item.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
 

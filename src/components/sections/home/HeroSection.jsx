@@ -11,18 +11,31 @@ const speedOfLightFont = Instrument_Serif({
 });
 
 const HERO_POSTER = '/images/hero/vidpole-poster.webp';
-const DESKTOP_VIDEO = '/videos/vidpole.mp4';
-const MOBILE_VIDEO = '/videos/vidpole-mobile.mp4';
+const HERO_VIDEO_DESKTOP = '/videos/vidpole-1080.mp4'; // 0.9 MB, no audio track (was 3.9 MB)
+const HERO_VIDEO_MOBILE = '/videos/vidpole-720.mp4'; // 0.3 MB
 
 export default function HeroSection() {
   const [videoSrc, setVideoSrc] = useState(null);
 
+  // Show the poster image first and start the background video only after the
+  // page has loaded, so the video never competes with HTML, CSS, JS and fonts.
+  // Skipped for Save-Data / 2G connections and reduced-motion users (poster stays).
   useEffect(() => {
-    const media = window.matchMedia('(min-width: 768px)');
-    const choose = () => setVideoSrc(media.matches ? DESKTOP_VIDEO : MOBILE_VIDEO);
-    choose();
-    media.addEventListener('change', choose);
-    return () => media.removeEventListener('change', choose);
+    const conn = navigator.connection;
+    if (conn && (conn.saveData || /(^|-)2g$/.test(conn.effectiveType || ''))) return undefined;
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined;
+
+    const start = () => {
+      const wide = window.matchMedia && window.matchMedia('(min-width: 1024px)').matches;
+      setVideoSrc(wide ? HERO_VIDEO_DESKTOP : HERO_VIDEO_MOBILE);
+    };
+
+    if (document.readyState === 'complete') {
+      const id = window.setTimeout(start, 0);
+      return () => window.clearTimeout(id);
+    }
+    window.addEventListener('load', start, { once: true });
+    return () => window.removeEventListener('load', start);
   }, []);
 
   return (
@@ -34,6 +47,7 @@ export default function HeroSection() {
             alt=""
             fill
             priority
+            fetchPriority="high"
             sizes="100vw"
             className="object-cover object-top"
           />

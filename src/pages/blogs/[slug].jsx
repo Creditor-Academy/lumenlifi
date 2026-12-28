@@ -55,10 +55,12 @@ function renderLinks(text, keyPrefix) {
 }
 
 function renderInline(text) {
-  if (!text || !text.includes('**')) return renderLinks(text, 'l');
+  const parts = (text || '').split('**');
+  // Bold needs a closing **, so an unpaired one stays as plain text.
+  if (parts.length < 3 || parts.length % 2 === 0) return renderLinks(text, 'l');
 
   const nodes = [];
-  text.split('**').forEach((part, index) => {
+  parts.forEach((part, index) => {
     if (!part) return;
     const content = renderLinks(part, `p${index}`);
     if (index % 2 === 1) {
@@ -160,6 +162,7 @@ export default function BlogPostPage({ post }) {
                 alt={post.imageAlt || post.title}
                 fill
                 priority
+                fetchPriority="high"
                 sizes="(max-width: 768px) 100vw, 768px"
                 className="object-cover object-center"
               />

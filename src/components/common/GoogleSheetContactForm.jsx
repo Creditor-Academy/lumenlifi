@@ -1,6 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { AlertCircle, CheckCircle2, ChevronDown, Loader2, Mail } from 'lucide-react';
+import { pushEvent } from '../../lib/analytics';
+import {
+  FORM_SEND_ERROR_MESSAGE,
+  interpretFormResponse,
+} from '../../lib/interpretFormResponse';
 
 const COUNTRY_CODES = [
   { code: 'US', dial: '+1', name: 'United States' },
@@ -129,6 +134,24 @@ export const PRIMARY_GOAL_OPTIONS = [
 const inter = { fontFamily: 'var(--font-inter, Inter), ui-sans-serif, system-ui, sans-serif' };
 const geist = { fontFamily: 'var(--font-geist-sans), Geist Sans, sans-serif' };
 
+function forwardLeadToWonder(fields) {
+  const wonderUrl = (process.env.NEXT_PUBLIC_WONDER_WEBHOOK_URL || '').trim();
+  if (!wonderUrl) return;
+
+  // no-cors rejects application/json because that header is not CORS-safelisted.
+  // The body is still the JSON fields; text/plain lets the browser send them.
+  try {
+    fetch(wonderUrl, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
+      body: JSON.stringify(fields),
+    }).catch(() => {});
+  } catch {
+    // A failed forward must not block the form or change its result.
+  }
+}
+
 export default function GoogleSheetContactForm({
   source = 'Contact Page',
   onSuccess,
@@ -150,6 +173,37 @@ export default function GoogleSheetContactForm({
   const [fieldErrors, setFieldErrors] = useState({});
   const [countryMenuOpen, setCountryMenuOpen] = useState(false);
   const countryDropdownRef = useRef(null);
+  const feedbackRef = useRef(null);
+
+  useEffect(() => {
+    if (status !== 'error' && status !== 'success') return undefined;
+    const el = feedbackRef.current;
+    if (!el) return undefined;
+
+    const align = () => {
+      const node = feedbackRef.current;
+      if (!node) return;
+      if (document.activeElement instanceof HTMLElement && document.activeElement !== document.body) {
+        document.activeElement.blur();
+      }
+      const header = document.querySelector('header');
+      const topInset = (header?.getBoundingClientRect().height || 0) + 16;
+      const rect = node.getBoundingClientRect();
+      const inView = rect.top >= topInset && rect.bottom <= window.innerHeight - 16;
+      if (inView) return;
+      // The page root uses overflow-x-hidden, so scrollIntoView does not move the window.
+      const nextTop = Math.max(0, window.scrollY + rect.top - topInset);
+      window.scrollTo({ top: nextTop, left: 0 });
+    };
+
+    align();
+    const frame = window.requestAnimationFrame(align);
+    const timer = window.setTimeout(align, 50);
+    return () => {
+      window.cancelAnimationFrame(frame);
+      window.clearTimeout(timer);
+    };
+  }, [status]);
 
   useEffect(() => {
     if (!countryMenuOpen) return;
@@ -230,48 +284,64 @@ export default function GoogleSheetContactForm({
     setStatus('submitting');
     setErrorMessage('');
 
-    try {
-      const fullPhone = phone.startsWith('+') ? phone : `${formData.countryCode} ${phone}`;
-      const params = new URLSearchParams();
-      params.append('firstName', firstName);
-      params.append('lastName', lastName);
-      params.append('phone', fullPhone);
-      params.append('email', email);
-      params.append('primaryGoal', primaryGoal);
-      params.append('consent', formData.consent ? 'Yes' : 'No');
-      params.append('source', source);
+    const fullPhone = phone.startsWith('+') ? phone : `${formData.countryCode} ${phone}`;
+    const params = new URLSearchParams();
+    params.append('firstName', firstName);
+    params.append('lastName', lastName);
+    params.append('phone', fullPhone);
+    params.append('email', email);
+    params.append('primaryGoal', primaryGoal);
+    params.append('consent', formData.consent ? 'Yes' : 'No');
+    params.append('source', source);
 
-      await fetch(scriptUrl, {
+    const outcome = await interpretFormResponse(
+      fetch(scriptUrl, {
         method: 'POST',
-        mode: 'no-cors',
         headers: {
           'Content-Type': 'application/x-www-form-urlencoded',
         },
         body: params.toString(),
-      });
+      })
+    );
 
-      setStatus('success');
-      setFormData({
-        firstName: '',
-        lastName: '',
-        countryIso: 'US',
-        countryCode: '+1',
-        phone: '',
-        email: '',
-        primaryGoal: '',
-        consent: false,
-      });
-      if (onSuccess) onSuccess();
-    } catch (err) {
-      console.error('Form submission error:', err);
+    if (outcome.status !== 'success') {
+      pushEvent('form_submit_error', { form_source: source });
       setStatus('error');
-      setErrorMessage('Failed to submit your request. Please check your connection and try again.');
+      setErrorMessage(outcome.message || FORM_SEND_ERROR_MESSAGE);
+      return;
     }
+
+    pushEvent('generate_lead', {
+      form_source: source,
+      lead_goal: primaryGoal,
+    });
+    forwardLeadToWonder({
+      firstName,
+      lastName,
+      phone: fullPhone,
+      email,
+      primaryGoal,
+      consent: formData.consent ? 'Yes' : 'No',
+      source,
+    });
+
+    setStatus('success');
+    setFormData({
+      firstName: '',
+      lastName: '',
+      countryIso: 'US',
+      countryCode: '+1',
+      phone: '',
+      email: '',
+      primaryGoal: '',
+      consent: false,
+    });
+    if (onSuccess) onSuccess();
   };
 
   if (status === 'success') {
     return (
-      <div className={`w-full px-2 py-8 text-center sm:px-4 sm:py-10 ${className}`}>
+      <div ref={feedbackRef} className={`w-full px-2 py-8 text-center sm:px-4 sm:py-10 ${className}`}>
         <div className="mx-auto flex max-w-md flex-col items-center">
           <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-emerald-50 text-[#00897B] ring-8 ring-emerald-50/70">
             <CheckCircle2 className="h-9 w-9" strokeWidth={1.75} />
@@ -319,6 +389,7 @@ export default function GoogleSheetContactForm({
       <form onSubmit={handleSubmit} className="space-y-4" noValidate>
         {status === 'error' && errorMessage && (
           <div
+            ref={feedbackRef}
             role="alert"
             className="flex items-start gap-2.5 rounded-lg border border-red-200 bg-red-50 px-3.5 py-2.5 !text-xs !font-normal text-red-700"
             style={inter}

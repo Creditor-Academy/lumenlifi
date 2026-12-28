@@ -1,4 +1,4 @@
-import { absoluteUrl, canonicalUrl, plainText } from './seo';
+import { absoluteUrl, canonicalUrl, plainText } from './seo.js';
 
 const ORG_ID = 'https://lifilumen.com/#organization';
 const SITE_ID = 'https://lifilumen.com/#website';
@@ -31,16 +31,23 @@ export const websiteSchema = {
   inLanguage: 'en',
 };
 
-export function productSchema({ name, description, image, category }) {
-  return {
+export function productSchema({ name, description, image, category, path = '/lifi-lamp' }) {
+  const schema = {
     '@type': 'Product',
     name,
     description,
-    image: [absoluteUrl(image)],
-    brand: { '@type': 'Brand', name: 'Lumen LiFi' },
-    category,
-    url: canonicalUrl('/lifi-lamp'),
   };
+
+  const images = (Array.isArray(image) ? image : [image]).filter(Boolean);
+  if (images.length > 0) {
+    schema.image = images.map((item) => absoluteUrl(item));
+  }
+
+  schema.brand = { '@type': 'Brand', name: 'Lumen LiFi' };
+  schema.category = category;
+  schema.url = canonicalUrl(path);
+
+  return schema;
 }
 
 export function breadcrumbSchema(items) {
