@@ -60,3 +60,23 @@ NEXT_PUBLIC_CONTACT_SCRIPT_URL=https://script.google.com/macros/s/YOUR_DEPLOYMEN
 
 > **Note:** On your live server (`/var/www/lumenlifi`), also create/update `.env.local` (or `.env`) with `NEXT_PUBLIC_CONTACT_SCRIPT_URL=...` and run `npm run build` before restarting the app, because `NEXT_PUBLIC_*` environment variables are inlined at build time.
 
+---
+
+## 3. Optional Wonder Engine forwarding
+
+Confirmed submissions are always written to the Google Sheet. A copy is sent to Wonder Engine only when this variable is set at **build time**:
+
+```env
+NEXT_PUBLIC_WONDER_WEBHOOK_URL=https://example.invalid/wonder/webhook
+```
+
+Leave it unset until the webhook URL is approved. When the variable is missing or blank, the site does not call Wonder Engine.
+
+When it is set, a submission that returned `{ "ok": true }` also POSTs the same fields as a JSON body:
+
+`firstName`, `lastName`, `phone`, `email`, `primaryGoal`, `consent`, `source`
+
+The request uses `mode: "no-cors"` and does not block the form. `Content-Type` is `text/plain;charset=UTF-8` so the browser can send the body without a CORS preflight (`application/json` is not allowed on a `no-cors` request). Parse the raw body as JSON. A failed or blocked forward does not change what the visitor sees.
+
+`NEXT_PUBLIC_*` values are inlined at build time. After setting the variable, run `npm run build` and restart the app.
+
