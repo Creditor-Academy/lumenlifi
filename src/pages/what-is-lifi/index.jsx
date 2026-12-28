@@ -4,7 +4,9 @@ import PageMeta from '../../components/seo/PageMeta';
 import Footer from '../../components/common/Footer';
 import WhatIsLiFiHero from '../../components/sections/what-is-lifi/WhatIsLiFiHero';
 import HowLiFiWorksSection from '../../components/sections/what-is-lifi/HowLiFiWorksSection';
+import WhatIsLiFiGuide, { whatIsLiFiFaqs } from '../../components/sections/what-is-lifi/WhatIsLiFiGuide';
 import FinalCTASection from '../../components/sections/home/FinalCTASection';
+import { faqSchema } from '../../lib/schema';
 
 
 export default function WhatIsLiFiPage() {
@@ -19,6 +21,7 @@ export default function WhatIsLiFiPage() {
           { name: 'Home', path: '/' },
           { name: 'What is LiFi', path: '/what-is-lifi' },
         ]}
+        jsonLd={faqSchema(whatIsLiFiFaqs)}
       />
       <Head>
         <meta
@@ -32,6 +35,7 @@ export default function WhatIsLiFiPage() {
       <main className="flex-grow">
         <WhatIsLiFiHero />
         <HowLiFiWorksSection />
+        <WhatIsLiFiGuide />
         <FinalCTASection />
       </main>
 
