@@ -621,15 +621,13 @@ function ApplicationsSection() {
                 onMouseEnter={() => setHoveredIdx(idx)}
                 onFocus={() => setHoveredIdx(idx)}
                 tabIndex={0}
-                className={`group relative min-h-[300px] overflow-hidden rounded-[1.75rem] outline-none transition-[flex,opacity,box-shadow] duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] focus-visible:ring-2 focus-visible:ring-[var(--lumen-cyan)] lg:min-h-0 ${
-                  isExpanded ? 'lg:flex-[3.4]' : 'lg:flex-[1]'
-                } ${isDimmed ? 'lg:opacity-65' : 'lg:opacity-100'}`}
+                className={`group relative min-h-[300px] overflow-hidden rounded-[1.75rem] outline-none transition-[flex,opacity,box-shadow] duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] focus-visible:ring-2 focus-visible:ring-[var(--lumen-cyan)] lg:min-h-0 ${isExpanded ? 'lg:flex-[3.4]' : 'lg:flex-[1]'
+                  } ${isDimmed ? 'lg:opacity-65' : 'lg:opacity-100'}`}
               >
                 {/* Desktop expanded: white panel + image */}
                 <div
-                  className={`absolute inset-0 hidden lg:flex ${
-                    isExpanded ? 'opacity-100' : 'pointer-events-none opacity-0'
-                  } transition-opacity duration-300`}
+                  className={`absolute inset-0 hidden lg:flex ${isExpanded ? 'opacity-100' : 'pointer-events-none opacity-0'
+                    } transition-opacity duration-300`}
                 >
                   <div className="flex w-[46%] flex-col justify-between bg-white p-6 xl:p-8">
                     <div>
@@ -667,9 +665,8 @@ function ApplicationsSection() {
 
                 {/* Collapsed / mobile view */}
                 <div
-                  className={`absolute inset-0 ${
-                    isExpanded ? 'lg:pointer-events-none lg:opacity-0' : 'opacity-100'
-                  } transition-opacity duration-300`}
+                  className={`absolute inset-0 ${isExpanded ? 'lg:pointer-events-none lg:opacity-0' : 'opacity-100'
+                    } transition-opacity duration-300`}
                 >
                   <Image
                     src={sector.image}
@@ -793,20 +790,18 @@ function CommunityExperienceSection() {
                 onMouseEnter={() => setActiveIdx(idx)}
                 onFocus={() => setActiveIdx(idx)}
                 tabIndex={0}
-                className={`group relative flex min-h-[300px] flex-col justify-between p-7 outline-none transition-all duration-300 ease-out sm:p-8 ${
-                  isActive
-                    ? 'bg-[var(--lumen-cyan)] shadow-[0_24px_50px_rgba(0,194,199,0.28)]'
-                    : 'bg-white shadow-[0_16px_40px_rgba(13,34,64,0.08)]'
-                }`}
+                className={`group relative flex min-h-[300px] flex-col justify-between p-7 outline-none transition-all duration-300 ease-out sm:p-8 ${isActive
+                  ? 'bg-[var(--lumen-cyan)] shadow-[0_24px_50px_rgba(0,194,199,0.28)]'
+                  : 'bg-white shadow-[0_16px_40px_rgba(13,34,64,0.08)]'
+                  }`}
                 style={{
                   borderRadius: '2.75rem 0.85rem 2.75rem 0.85rem',
                 }}
               >
                 <div>
                   <div
-                    className={`mb-6 inline-flex h-11 w-11 items-center justify-center rounded-full transition-colors duration-300 ${
-                      isActive ? 'bg-white text-[#0D2240]' : 'bg-[#0D2240] text-white'
-                    }`}
+                    className={`mb-6 inline-flex h-11 w-11 items-center justify-center rounded-full transition-colors duration-300 ${isActive ? 'bg-white text-[#0D2240]' : 'bg-[#0D2240] text-white'
+                      }`}
                   >
                     <ExpIcon size={18} strokeWidth={1.75} />
                   </div>
@@ -824,9 +819,8 @@ function CommunityExperienceSection() {
                     {exp.label}
                   </span>
                   <span
-                    className={`inline-flex h-10 w-10 items-center justify-center rounded-full transition-colors duration-300 ${
-                      isActive ? 'bg-[#0D2240] text-white' : 'bg-[#0D2240] text-white'
-                    }`}
+                    className={`inline-flex h-10 w-10 items-center justify-center rounded-full transition-colors duration-300 ${isActive ? 'bg-[#0D2240] text-white' : 'bg-[#0D2240] text-white'
+                      }`}
                   >
                     <ArrowRight size={16} strokeWidth={2} />
                   </span>
@@ -1018,8 +1012,8 @@ export default function AcademyPage() {
   return (
     <div className="flex flex-col min-h-screen antialiased font-sans lumen-page-bg text-[#0D2240]">
       <PageMeta
-        title="LiFi Academy | Courses & Learning Resources | Lumen LiFi"
-        description="Learn LiFi with Lumen LiFi Academy. Guides, tutorials and learning resources on light-based wireless communication for beginners and professionals."
+        title="Free LiFi Course & Live Classes | Lumen LiFi Academy"
+        description="Join Lumen LiFi Academy free: learn LiFi basics, attend live classes, meet the community and explore the path to becoming a certified reseller."
         path="/Academy"
         image="/brand/logo.webp"
         crumbs={[
