@@ -560,6 +560,27 @@ const ALL_BLOG_POSTS = [
       },
       {
         "type": "h2",
+        "text": "Which devices benefit from WiFi 7?"
+      },
+      {
+        "type": "p",
+        "text": "WiFi 7 helps most when both ends of the connection support it. Check your devices before you upgrade:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**Newer phones, tablets and laptops** that list WiFi 7 (802.11be) in their specs get the wider channels and Multi-Link Operation.",
+          "**Gaming consoles, PCs and streaming boxes** that support WiFi 7 benefit from steadier, lower-delay links, especially in busy homes.",
+          "**Older WiFi 6, 6E and WiFi 5 devices** still connect, because WiFi 7 is backward compatible, but they use their own standard and will not see the new features.",
+          "**Smart-home gadgets such as plugs, bulbs and sensors** usually need very little bandwidth and often use 2.4 GHz, so they gain little from WiFi 7 directly. They do benefit when heavier devices move off the crowded bands."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Quick check: look for \"WiFi 7\" or \"802.11be\" in the device's settings or spec sheet. If most of your devices are older, placement and a mesh setup may help more than a new router (see the table below). For one room that needs a steady lane, the [LiFi Lamp](/lifi-lamp) adds LiFi on top of WiFi 7."
+      },
+      {
+        "type": "h2",
         "text": "So, is WiFi 7 worth it?"
       },
       {
@@ -1128,9 +1149,9 @@ const ALL_BLOG_POSTS = [
     date: 'Oct 26, 2026',
     dateIso: '2026-10-26',
     title: 'How to Style an Unused Corner into a Workspace Using the LiFi Lamp',
-    metaTitle: 'How to Style an Unused Corner into a Workspace Using the LiFi Lamp | Lumen LiFi',
+    metaTitle: 'Turn a Spare Corner into a LiFi Lamp Workspace | Lumen LiFi',
     metaDescription:
-      'Turn any unused corner into a tidy, connected workspace with the LiFi Lamp. Four simple styling steps covering a shelf, router tray, headphone hook, and task light.',
+      'Turn an unused corner into a tidy, connected workspace with the LiFi Lamp. Four simple styling steps: shelf, router tray, headphone hook and task light.',
     metaKeywords:
       'LiFi desk lamp, LiFi Lamp workspace, corner workspace setup, LiFi home office, Lumen LiFi, LiFi lamp styling, standing desk corner, light-based internet home setup',
     excerpt:
@@ -1294,7 +1315,7 @@ const ALL_BLOG_POSTS = [
     date: 'Oct 23, 2026',
     dateIso: '2026-10-24',
     title: 'LiFi Myths Debunked: What Actually Is (and Isn’t) True',
-    metaTitle: 'LiFi Myths Debunked: What Actually Is (and Isn’t) True | Lumen LiFi',
+    metaTitle: 'LiFi Myths Debunked: What Is Actually True | Lumen LiFi',
     metaDescription:
       'Separating LiFi fact from fiction: it does not replace WiFi, the room does not have to be dark, and flicker is not visible. See what is actually true.',
     metaKeywords:
@@ -1451,7 +1472,7 @@ const ALL_BLOG_POSTS = [
     date: 'Oct 22, 2026',
     dateIso: '2026-10-22',
     title: 'LiFi Use Cases That Matter: Gaming, Streaming and More Controlled Connectivity',
-    metaTitle: 'LiFi Use Cases: Gaming, Streaming and Controlled Connectivity | Lumen LiFi',
+    metaTitle: 'LiFi for Gaming & Streaming: Use Cases | Lumen LiFi',
     metaDescription:
       'Discover where LiFi works best: gaming, streaming, home offices, bedrooms and private spaces. See real use cases and how it pairs with WiFi.',
     metaKeywords:

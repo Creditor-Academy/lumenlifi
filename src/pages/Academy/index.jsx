@@ -1016,7 +1016,7 @@ export default function AcademyPage() {
         title="Free LiFi Course & Live Classes | Lumen LiFi Academy"
         description="Join Lumen LiFi Academy free: learn LiFi basics, attend live classes, meet the community and explore the path to becoming a certified reseller."
         path="/Academy"
-        image="/brand/logo.webp"
+        image="/images/academy/autoTransport.webp"
         crumbs={[
           { name: 'Home', path: '/' },
           { name: 'Academy', path: '/Academy' },

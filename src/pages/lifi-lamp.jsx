@@ -6,7 +6,12 @@ import Footer from '../components/common/Footer';
 import PoleHeroSection from '../components/sections/products/PoleHeroSection';
 import PoleFeaturesSection from '../components/sections/products/PoleFeaturesSection';
 import PoleImageScroller from '../components/sections/products/PoleImageScroller';
+import LampBulbCompareSection, {
+  LAMP_BULB_FAQS,
+} from '../components/sections/products/LampBulbCompareSection';
 import FinalCTASection from '../components/sections/home/FinalCTASection';
+import JsonLd from '../components/seo/JsonLd';
+import { faqSchema } from '../lib/schema';
 
 export default function LifiLampPage() {
   return (
@@ -41,9 +46,17 @@ export default function LifiLampPage() {
         <PoleHeroSection />
         <PoleImageScroller />
         <PoleFeaturesSection />
+        <LampBulbCompareSection />
         <FinalCTASection />
       </main>
 
+      <JsonLd
+        id="lifi-lamp-faq"
+        data={{
+          '@context': 'https://schema.org',
+          ...faqSchema(LAMP_BULB_FAQS),
+        }}
+      />
       <Footer />
     </div>
   );
