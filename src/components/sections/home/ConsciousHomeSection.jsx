@@ -46,7 +46,9 @@ export default function ConsciousHomeSection() {
             className="!mb-3 !text-[10px] !font-normal uppercase tracking-[0.2em] text-[var(--lumen-cyan)] sm:!mb-4 sm:!text-xs"
             style={inter}
           >
-            Coming Soon — LiFi Lamp
+            <Link href="/lifi-lamp" prefetch={false} className="!text-[var(--lumen-cyan)] hover:underline">
+              Coming Soon — LiFi Lamp
+            </Link>
           </p>
 
           <h2
@@ -91,6 +93,14 @@ export default function ConsciousHomeSection() {
 
         {/* Right — features panel */}
         <div className="relative min-h-[32rem] lg:col-span-7 lg:min-h-0">
+          {/* The whole lamp panel opens the lamp page: visitors click the picture and the features. */}
+          <Link
+            href="/lifi-lamp"
+            prefetch={false}
+            aria-label="See the LiFi Lamp"
+            className="absolute inset-0 z-20 focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-[var(--lumen-cyan)]"
+          />
+
           {/* Mobile / tablet */}
           <div className="pointer-events-none absolute inset-0 overflow-hidden bg-[#0D2240] lg:hidden" aria-hidden="true">
             <div className="absolute inset-y-0 right-0 w-[72%]">
