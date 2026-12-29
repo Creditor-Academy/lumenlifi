@@ -31,6 +31,7 @@ export default function FrequentlyAskedQuestionsPage() {
         title="FAQs | Frequently Asked Questions | Lumen LiFi"
         description="Find answers to common questions about LiFi lamps, setup, compatibility and support. Visit the Lumen LiFi Frequently Asked Questions."
         path="/frequently-asked-questions"
+        image="/images/hero/wifiandlifi.webp"
         crumbs={[
           { name: 'Home', path: '/' },
           { name: 'Frequently Asked Questions', path: '/frequently-asked-questions' },
