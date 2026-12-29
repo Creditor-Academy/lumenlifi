@@ -33,7 +33,7 @@ export default function ContactFormBlock() {
 
         <div className="mt-8 flex flex-wrap items-center gap-3">
           <a
-            href={`mailto:${OPS_EMAIL}?subject=Get%20Started%20with%20LumenFi`}
+            href={`mailto:${OPS_EMAIL}?subject=Get%20Started%20with%20Lumen%20LiFi`}
             className="inline-flex h-11 items-center justify-center gap-2 rounded-full bg-[#0D2240] px-6 text-sm !font-normal text-white transition-colors hover:bg-[#16325c]"
             style={{ fontFamily: 'var(--font-inter, Inter), ui-sans-serif, system-ui, sans-serif' }}
           >
@@ -41,7 +41,7 @@ export default function ContactFormBlock() {
             <ArrowRight className="h-4 w-4" strokeWidth={1.75} />
           </a>
           <a
-            href={`mailto:${SALES_EMAIL}?subject=LumenFi%20Inquiry`}
+            href={`mailto:${SALES_EMAIL}?subject=Lumen%20LiFi%20Inquiry`}
             className="inline-flex h-11 items-center justify-center gap-2 rounded-full border border-[#0D2240]/20 bg-white px-6 text-sm !font-normal text-[#0D2240] transition-colors hover:border-[var(--lumen-cyan)]/50 hover:bg-[#EBF5FF]"
             style={{ fontFamily: 'var(--font-inter, Inter), ui-sans-serif, system-ui, sans-serif' }}
           >
@@ -92,7 +92,7 @@ export default function ContactFormBlock() {
                 className="!text-sm !font-normal leading-relaxed text-[#0D2240]"
                 style={{ fontFamily: 'var(--font-inter, Inter), ui-sans-serif, system-ui, sans-serif' }}
               >
-                LumenFi — Light-speed connectivity for modern homes
+                Lumen LiFi — Light-speed connectivity for modern homes
               </span>
             </li>
           </ul>

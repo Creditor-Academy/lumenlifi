@@ -20,7 +20,7 @@ export default function AboutSection() {
             className="!text-sm !font-normal leading-[1.85] text-[#161C3B]/70 sm:!text-base lg:pt-10"
             style={{ fontFamily: 'var(--font-inter, Inter), ui-sans-serif, system-ui, sans-serif' }}
           >
-            LumenFi was created to bring faster, smarter connectivity into everyday life. By combining light and smart technology, we deliver a seamless, secure, and high-speed internet experience.
+            Lumen LiFi was created to bring faster, smarter connectivity into everyday life. By combining light and smart technology, we deliver a seamless, secure, and high-speed internet experience.
           </p>
         </div>
 

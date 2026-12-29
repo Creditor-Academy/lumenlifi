@@ -10,9 +10,9 @@ const KIT_ITEMS = [
     id: 'router',
     label: 'Step 01',
     title: 'Router Box.',
-    body: 'Plug your house internet feed into the LumenFi routing box — the bridge between your ISP and light-speed LiFi.',
+    body: 'Plug your house internet feed into the Lumen LiFi routing box — the bridge between your ISP and light-speed LiFi.',
     image: '/images/products/router.webp',
-    alt: 'LumenFi RevF router box with cyan accent lighting',
+    alt: 'Lumen LiFi RevF router box with cyan accent lighting',
   },
   {
     id: 'injector',
@@ -20,7 +20,7 @@ const KIT_ITEMS = [
     title: 'PoE Injector.',
     body: 'Combine data and power into one cable run. Clean installs, fewer wall adapters, one powered line to the Access Point.',
     image: '/images/products/injector.webp',
-    alt: 'LumenFi PoE injector with DATA IN and PoE OUT ports',
+    alt: 'Lumen LiFi PoE injector with DATA IN and PoE OUT ports',
   },
   {
     id: 'controller',
@@ -28,7 +28,7 @@ const KIT_ITEMS = [
     title: 'RevF Controller.',
     body: 'Connect the powered line to the RevF Access Point. Wall-mount ready — the control hub for every light cone in the room.',
     image: '/images/products/controller.webp',
-    alt: 'LumenFi RevF controller connected to photonic access point',
+    alt: 'Lumen LiFi RevF controller connected to photonic access point',
   },
   {
     id: 'photonic',
@@ -36,7 +36,7 @@ const KIT_ITEMS = [
     title: 'Photonic Antennas.',
     body: 'Mount ceiling antennas to broadcast secure light cones — high-bandwidth coverage without radio interference.',
     image: '/images/products/photonic.webp',
-    alt: 'LumenFi photonic antennas casting cyan LiFi light cones',
+    alt: 'Lumen LiFi photonic antennas casting cyan light cones',
   },
   {
     id: 'dongle',
@@ -44,7 +44,7 @@ const KIT_ITEMS = [
     title: 'USB LiFi Dongles.',
     body: 'Plug dongles into laptops to catch optical signals. Instant uplink wherever the light reaches.',
     image: '/images/products/dongel.webp',
-    alt: 'LumenFi USB LiFi dongle projecting a cyan light beam',
+    alt: 'Lumen LiFi USB dongle projecting a cyan light beam',
   },
 ];
 

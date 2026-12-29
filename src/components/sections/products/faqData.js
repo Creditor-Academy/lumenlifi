@@ -4,7 +4,7 @@ export const FAQ_ITEMS = [
     a: 'Li-Fi (Light Fidelity) is a cutting-edge wireless communication technology that uses light waves instead of traditional radio frequencies to transmit data. By modulating LED light, it provides secure, high-speed internet connectivity.',
   },
   {
-    q: '2. How does the Lumenfi kit work?',
+    q: '2. How does the Lumen LiFi kit work?',
     a: 'Our kits use photonic antennas that connect to your lighting infrastructure. These antennas receive data from your network and project it via light pulses, which are then captured by a receiver dongle attached to your device.',
   },
   {
@@ -44,7 +44,7 @@ export const FAQ_ITEMS = [
     a: 'The light used is standard LED illumination. The modulation happens at speeds far beyond what the human eye can perceive, and the lamp is designed to be flicker-free.',
   },
   {
-    q: '12. What devices are compatible with Lumenfi?',
+    q: '12. What devices are compatible with Lumen LiFi?',
     a: 'Any device equipped with a USB port can utilize our receiver dongles to connect to the network.',
   },
   {
@@ -72,7 +72,7 @@ export const FAQ_ITEMS = [
     a: 'You can contact our sales or support team directly through our website to request and purchase additional hardware for your setup.',
   },
   {
-    q: '19. Is the Lumenfi kit difficult to install?',
+    q: '19. Is the Lumen LiFi kit difficult to install?',
     a: 'Our kits are designed for straightforward integration with existing lighting environments. Detailed installation guides are provided with every shipment.',
   },
   {

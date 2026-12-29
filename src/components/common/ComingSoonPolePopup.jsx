@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 import { useRouter } from 'next/router';
 import { ArrowRight, X } from 'lucide-react';
+import PreorderLink from './PreorderLink';
 
 const geist = { fontFamily: 'var(--font-geist-sans), Geist Sans, sans-serif' };
 const inter = { fontFamily: 'var(--font-inter, Inter), ui-sans-serif, system-ui, sans-serif' };
@@ -138,7 +139,7 @@ export default function ComingSoonPolePopup() {
             className="inline-flex items-center rounded-full border border-[var(--lumen-cyan)]/45 bg-[var(--lumen-cyan)]/10 px-2.5 py-0.5 !text-[9px] !font-normal uppercase tracking-[0.18em] text-[var(--lumen-cyan)]"
             style={inter}
           >
-            Coming soon
+            Pre order now
           </span>
           <h2
             id="coming-soon-pole-title"
@@ -151,7 +152,7 @@ export default function ComingSoonPolePopup() {
             className="!mx-auto !mt-1.5 max-w-[16rem] !text-xs !font-normal leading-relaxed text-white/65"
             style={inter}
           >
-            Indoor décor lamps with built-in LiFi — launching soon.
+            Indoor décor lamps with built-in LiFi — now available to pre-order.
           </p>
         </div>
 
@@ -179,17 +180,14 @@ export default function ComingSoonPolePopup() {
           </ul>
 
           <div className="mt-4 flex flex-col gap-2 sm:flex-row sm:justify-center">
-            <a
-              href="https://app.tilled.com/pay/cs_8WrwuiIiMrBieL21ZoLNZ#fidkdWxabmB8Jz8ndW5aR1d1bkgwdTxVYlNhd2tzbjFDMU8xNmZ2TE9WYDNTQEZjRjBkcF9UfH83fEpwSUl1Z2dMbDI8TWlHR2FPUTRsfEx9SFVSYElIdV82b0BWTzRLQDFkTXQzZkJ2UlIzNEg2MX9xTCcpJ2RmZmpwa3FabGEnPydkZmZxWkJpQmlWS1Z3bEtoPHJQMnFwfXJqYScpJ2RmZmpwa3Faa2RoYCc%2FJ0xodWB3bHBoJUJ3anB1J3g%3D"
-              target="_blank"
-              rel="noopener noreferrer"
+            <PreorderLink
               onClick={dismiss}
               className="inline-flex min-h-[2.5rem] items-center justify-center gap-1.5 rounded-full bg-[#0D2240] px-5 text-sm !font-normal !text-white transition-opacity hover:opacity-90"
               style={inter}
             >
               Pre order now
               <ArrowRight className="h-3.5 w-3.5" strokeWidth={1.75} />
-            </a>
+            </PreorderLink>
             <button
               type="button"
               onClick={dismiss}

@@ -13,7 +13,7 @@ This document contains the step-by-step instructions and Google Apps Script code
 | **Last Name** | `lastName` | Text | Yes | User's last name |
 | **Phone** | `phone` | Phone | Yes | Includes selected country code |
 | **Email** | `email` | Email | Yes | Validated email address |
-| **Primary Goal** | `primaryGoal` | Dropdown | No | `I want to learn about Li-Fi`, `I want to become a certified reseller`, `I want to join the community`, `I want to explore industry applications` |
+| **Primary Goal** | `primaryGoal` | Dropdown | No | `I want to pre-order the LiFi Lamp`, `I want to learn about Li-Fi`, `I want to become a certified reseller`, `I want to join the community`, `I want to explore industry applications` |
 | **Consent Agreed** | `consent` | Checkbox | Yes | `Yes` / `No` |
 | **Source** | `source` | Metadata | Auto | `Contact Page` or `Academy Page` |
 

@@ -34,7 +34,7 @@ export default function ContactPage() {
           <div className="absolute inset-0 -z-20">
             <Image
               src="/images/contact/contact1.webp"
-              alt="LumenFi RevF hardware under LiFi light"
+              alt="Lumen LiFi RevF hardware under LiFi light"
               fill
               priority
               fetchPriority="high"
@@ -78,7 +78,7 @@ export default function ContactPage() {
 
               <div className="mt-8 flex flex-wrap items-center gap-3">
                 <a
-                  href="mailto:operations@lumenlifi.com?subject=Get%20Started%20with%20LumenFi"
+                  href="mailto:operations@lumenlifi.com?subject=Get%20Started%20with%20Lumen%20LiFi"
                   className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-[#EBF5FF] px-7 text-sm !font-normal text-black transition-colors hover:bg-white"
                   style={{ fontFamily: 'var(--font-inter, Inter), ui-sans-serif, system-ui, sans-serif' }}
                 >
@@ -86,7 +86,7 @@ export default function ContactPage() {
                   <ArrowRight className="h-4 w-4" strokeWidth={1.75} />
                 </a>
                 <a
-                  href="mailto:rupali@lifilumen.com?subject=LumenFi%20Inquiry"
+                  href="mailto:rupali@lifilumen.com?subject=Lumen%20LiFi%20Inquiry"
                   className="inline-flex h-12 items-center justify-center gap-2 rounded-full border border-white/25 bg-white/5 px-7 text-sm !font-normal text-[#EBF5FF] transition-colors hover:border-[var(--lumen-cyan)]/50 hover:bg-white/10"
                   style={{ fontFamily: 'var(--font-inter, Inter), ui-sans-serif, system-ui, sans-serif' }}
                 >

@@ -1,7 +1,8 @@
 import { useEffect } from 'react';
 import { pushEvent } from '../../lib/analytics';
+import { LAMP_PREORDER_URL } from '../../lib/preorder';
 
-const TRACKED_HREF_PARTS = ['app.tilled.com', 'rzp.io', 'calendly.com'];
+const TRACKED_HREF_PARTS = ['app.tilled.com', 'rzp.io', 'calendly.com', LAMP_PREORDER_URL.toLowerCase()];
 
 function isTrackedCtaHref(href) {
   if (typeof href !== 'string') return false;

@@ -41,7 +41,7 @@ export default function Footer() {
             <div className="relative h-28 w-28 shrink-0 overflow-hidden rounded-full border border-white/20 bg-white p-2.5 sm:h-36 sm:w-36 sm:p-3">
               <Image
                 src="/brand/logo.webp"
-                alt="LumenFi"
+                alt="Lumen LiFi"
                 width={144}
                 height={144}
                 loading="lazy"
@@ -157,7 +157,7 @@ export default function Footer() {
                 href="https://www.facebook.com/lumenlifi/"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="LumenFi on Facebook"
+                aria-label="Lumen LiFi on Facebook"
                 className="flex h-10 w-10 items-center justify-center rounded-full border border-white/20 text-white transition-colors hover:border-white/40 hover:bg-white/5"
               >
                 <svg className="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -168,7 +168,7 @@ export default function Footer() {
                 href="https://www.instagram.com/lumenlifi/"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="LumenFi on Instagram"
+                aria-label="Lumen LiFi on Instagram"
                 className="flex h-10 w-10 items-center justify-center rounded-full border border-white/20 text-white transition-colors hover:border-white/40 hover:bg-white/5"
               >
                 <svg className="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -179,7 +179,7 @@ export default function Footer() {
                 href="https://www.linkedin.com/company/lumen-lifi"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="LumenFi on LinkedIn"
+                aria-label="Lumen LiFi on LinkedIn"
                 className="flex h-10 w-10 items-center justify-center rounded-full border border-white/20 text-white transition-colors hover:border-white/40 hover:bg-white/5"
               >
                 <svg className="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -190,7 +190,7 @@ export default function Footer() {
                 href="https://www.youtube.com/@lifilumen"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="LumenFi on YouTube"
+                aria-label="Lumen LiFi on YouTube"
                 className="flex h-10 w-10 items-center justify-center rounded-full border border-white/20 text-white transition-colors hover:border-white/40 hover:bg-white/5"
               >
                 <svg className="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -229,7 +229,7 @@ export default function Footer() {
           className="text-center text-xs font-normal text-neutral-500"
           style={{ fontFamily: 'var(--font-inter, Inter), ui-sans-serif, system-ui, sans-serif' }}
         >
-          © 2026 LumenFi. All rights reserved.
+          © 2026 Lumen LiFi. All rights reserved.
         </p>
         <button
           type="button"

@@ -64,6 +64,7 @@ const EXPECTED_HEADERS = [
  * Allowed Primary Goal dropdown options (matches website form options).
  */
 const VALID_PRIMARY_GOALS = [
+  'I want to pre-order the LiFi Lamp',
   'I want to learn about Li-Fi',
   'I want to become a certified reseller',
   'I want to join the community',
