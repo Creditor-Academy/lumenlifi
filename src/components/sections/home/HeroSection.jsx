@@ -1,5 +1,7 @@
 import { useEffect, useState } from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
+import { ArrowUpRight } from 'lucide-react';
 import { Instrument_Serif } from 'next/font/google';
 
 const speedOfLightFont = Instrument_Serif({
@@ -157,6 +159,15 @@ export default function HeroSection() {
                   One seamless connection powered by both.
                 </p>
               </div>
+
+              <Link
+                href="/lifi-lamp"
+                prefetch={false}
+                className="mt-8 inline-flex min-h-[3rem] items-center justify-center gap-2 rounded-full bg-[var(--lumen-cyan)] px-6 text-sm !font-normal !text-[#0c1228] transition-opacity hover:opacity-90"
+              >
+                Explore LiFi Lamp
+                <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
             </div>
           </div>
         </div>

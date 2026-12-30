@@ -1,26 +1,11 @@
 import { useEffect } from 'react';
+import { isLiveSite, loadWhenIdle } from '../../lib/analytics';
 
+/** Meta pixel for the home page. Clarity is loaded for every page in ClarityTracking. */
 export default function DeferredAnalytics() {
   useEffect(() => {
-    const load = () => {
-      if (window.__lumenAnalyticsLoaded) return;
-      window.__lumenAnalyticsLoaded = true;
-
-      if (!window.clarity) {
-        (function (c, l, a, r, i, t, y) {
-          c[a] =
-            c[a] ||
-            function () {
-              (c[a].q = c[a].q || []).push(arguments);
-            };
-          t = l.createElement(r);
-          t.async = 1;
-          t.src = 'https://www.clarity.ms/tag/' + i;
-          y = l.getElementsByTagName(r)[0];
-          y.parentNode.insertBefore(t, y);
-        })(window, document, 'clarity', 'script', 'xmpy53son7');
-      }
-
+    if (!isLiveSite()) return undefined;
+    return loadWhenIdle(() => {
       if (!window.fbq) {
         !(function (f, b, e, v, n, t, s) {
           if (f.fbq) return;
@@ -41,21 +26,7 @@ export default function DeferredAnalytics() {
         window.fbq('init', '2911650089213039');
         window.fbq('track', 'PageView');
       }
-    };
-
-    const onInteraction = () => {
-      load();
-      window.removeEventListener('scroll', onInteraction);
-      window.removeEventListener('click', onInteraction);
-      window.removeEventListener('keydown', onInteraction);
-    };
-
-    window.addEventListener('scroll', onInteraction, { once: true, passive: true });
-    window.addEventListener('click', onInteraction, { once: true });
-    window.addEventListener('keydown', onInteraction, { once: true });
-
-    const idleTimer = window.setTimeout(load, 5000);
-    return () => window.clearTimeout(idleTimer);
+    });
   }, []);
 
   return (
