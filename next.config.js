@@ -95,6 +95,28 @@ const nextConfig = withBundleAnalyzer({
         destination: '/frequently-asked-questions',
         permanent: true,
       },
+      // Addresses Google picked up that never had a page. The first two were cut
+      // short, and the third is the route's file name used as a link.
+      {
+        source: '/lifi-',
+        destination: '/lifi-lamp',
+        permanent: true,
+      },
+      {
+        source: '/what-is-',
+        destination: '/what-is-lifi',
+        permanent: true,
+      },
+      {
+        source: '/blogs/:name(\\[slug\\]|%5[Bb]slug%5[Dd])',
+        destination: '/blogs',
+        permanent: true,
+      },
+      {
+        source: '/join-our-community',
+        destination: '/contact',
+        permanent: true,
+      },
     ];
   },
   async headers() {
