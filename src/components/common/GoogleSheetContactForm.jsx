@@ -387,7 +387,7 @@ export default function GoogleSheetContactForm({
         </p>
       </div>
 
-      <form onSubmit={handleSubmit} className="space-y-4" noValidate>
+      <form onSubmit={handleSubmit} className="space-y-4" noValidate data-clarity-mask="true">
         {status === 'error' && errorMessage && (
           <div
             ref={feedbackRef}
