@@ -125,6 +125,7 @@ function CountryFlag({ code, className = 'h-3.5 w-5 rounded-[2px] object-cover s
 }
 
 export const PRIMARY_GOAL_OPTIONS = [
+  'I want to pre-order the LiFi Lamp',
   'I want to learn about Li-Fi',
   'I want to become a certified reseller',
   'I want to join the community',
@@ -386,7 +387,7 @@ export default function GoogleSheetContactForm({
         </p>
       </div>
 
-      <form onSubmit={handleSubmit} className="space-y-4" noValidate>
+      <form onSubmit={handleSubmit} className="space-y-4" noValidate data-clarity-mask="true">
         {status === 'error' && errorMessage && (
           <div
             ref={feedbackRef}
@@ -607,7 +608,7 @@ export default function GoogleSheetContactForm({
               className="cursor-pointer !text-[11.5px] !font-normal leading-relaxed text-[#0D2240]/75"
               style={inter}
             >
-              By checking this box, I agree to Lumenfi&apos;s{' '}
+              By checking this box, I agree to Lumen LiFi&apos;s{' '}
               <Link
                 href="/terms-and-conditions"
                 target="_blank"

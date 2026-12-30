@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
+import PreorderLink from '../../common/PreorderLink';
 
 const geist = { fontFamily: 'var(--font-geist-sans), Geist Sans, sans-serif' };
 const inter = { fontFamily: 'var(--font-inter, Inter), ui-sans-serif, system-ui, sans-serif' };
@@ -30,16 +31,13 @@ export default function FinalCTASection() {
             </h2>
 
             <div className="mt-10 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
-              <a
-                href="https://app.tilled.com/pay/cs_8WrwuiIiMrBieL21ZoLNZ#fidkdWxabmB8Jz8ndW5aR1d1bkgwdTxVYlNhd2tzbjFDMU8xNmZ2TE9WYDNTQEZjRjBkcF9UfH83fEpwSUl1Z2dMbDI8TWlHR2FPUTRsfEx9SFVSYElIdV82b0BWTzRLQDFkTXQzZkJ2UlIzNEg2MX9xTCcpJ2RmZmpwa3FabGEnPydkZmZxWkJpQmlWS1Z3bEtoPHJQMnFwfXJqYScpJ2RmZmpwa3Faa2RoYCc%2FJ0xodWB3bHBoJUJ3anB1J3g%3D"
-                target="_blank"
-                rel="noopener noreferrer"
+              <PreorderLink
                 className="inline-flex min-h-[3.25rem] items-center justify-center gap-2 rounded-full bg-white px-9 text-base !font-normal !text-[#0D2240] transition-opacity hover:opacity-90"
                 style={inter}
               >
                 Pre Order Now
                 <ArrowRight className="h-4 w-4" strokeWidth={1.75} />
-              </a>
+              </PreorderLink>
               <Link
                 href="/Academy"
                 prefetch={false}

@@ -167,7 +167,7 @@ const SuperSafeForWork = () => {
                 <div className="absolute inset-0 bg-[#00C2C7]/5 blur-3xl rounded-full opacity-30 group-hover:opacity-50 transition-opacity duration-500"></div>
                 <div className="relative rounded-lg overflow-hidden border border-[#00C2C7]/20 shadow-2xl animate-float">
                   <img
-                    alt="LumenFi Technical Infrastructure Diagram"
+                    alt="Lumen LiFi Technical Infrastructure Diagram"
                     className="w-full h-auto block"
                     src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAbE5M5QZ6caoPhIDT8VRB2hxoDmuWLsX1ZyI1m95bAIrR8Ty61M1otKMrLX5z0srgWiIk9ZdvzcB-jdM_B7rJb4RJLmbSEXBGbJ9kXN74kHNtGympjbJK86NajKT6MiyjG8MbNjeHLblPkiNizTzAsOG9MdxY9HtDxb1kjK7L8qmt6sbI74X6XbYGRftiC87ZCuW3h6swQmEv7EZuojNW6baG816iaf6ZtgTo1Ip3frmddKQUMTv4h4OFyGMQS6ZE9aA"
                   />

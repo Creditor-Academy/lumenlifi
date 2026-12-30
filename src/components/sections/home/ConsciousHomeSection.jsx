@@ -47,7 +47,7 @@ export default function ConsciousHomeSection() {
             style={inter}
           >
             <Link href="/lifi-lamp" prefetch={false} className="!text-[var(--lumen-cyan)] hover:underline">
-              Coming Soon — LiFi Lamp
+              Pre order now — LiFi Lamp
             </Link>
           </p>
 
@@ -86,7 +86,7 @@ export default function ConsciousHomeSection() {
               Ready for the LiFi Lamp?
             </p>
             <p className="!mt-2 !text-sm !font-normal leading-relaxed text-[#0D2240]/55" style={inter}>
-              Home décor that lights your room and connects your devices — launching soon.
+              Home décor that lights your room and connects your devices — now available to pre-order.
             </p>
           </div>
         </div>

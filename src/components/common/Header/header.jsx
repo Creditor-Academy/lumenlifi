@@ -88,14 +88,14 @@ export default function Header() {
       <div className="relative h-7 w-7 shrink-0 overflow-hidden rounded-md bg-white p-0.5 sm:h-8 sm:w-8">
         <Image
           src="/brand/logo.webp"
-          alt="LumenFi"
+          alt="Lumen LiFi"
           width={32}
           height={32}
           className="h-full w-full object-contain"
         />
       </div>
       <span className="text-[11px] !font-normal uppercase tracking-[0.14em] text-white sm:text-xs">
-        Lumen<span className="text-[var(--lumen-cyan)]">Fi</span>
+        Lumen <span className="text-[var(--lumen-cyan)]">LiFi</span>
       </span>
     </Link>
   );

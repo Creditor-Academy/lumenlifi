@@ -3,7 +3,7 @@ import { Coins } from 'lucide-react';
 const FEATURES = [
   {
     title: 'Self-Subsidizing Hardware',
-    desc: 'Your LumenFi router is a DePIN node. Keep it plugged in and providing coverage, and it earns tokens that actively offset its own cost—no monthly rental fees for a dead-end modem.',
+    desc: 'Your Lumen LiFi router is a DePIN node. Keep it plugged in and providing coverage, and it earns tokens that actively offset its own cost—no monthly rental fees for a dead-end modem.',
   },
   {
     title: 'Plug-and-Play Earning',

@@ -52,9 +52,9 @@ assert.deepEqual(productSchema({ ...lampInput, path: '/lifi-lamp' }), lamp);
 assertProduct(lamp, 'https://lifilumen.com/lifi-lamp');
 
 const router = productSchema({
-  name: 'LumenFi 3-in-1 Router',
+  name: 'Lumen LiFi 3-in-1 Router',
   description:
-    'Meet the LumenFi 3-in-1 Router: Wi-Fi 7 convenience, High-Speed Internet Li-Fi security, and DePIN tokenization that pays you for your bandwidth—all in one connectivity hub.',
+    'Meet the Lumen LiFi 3-in-1 Router: Wi-Fi 7 convenience, High-Speed Internet Li-Fi security, and DePIN tokenization that pays you for your bandwidth—all in one connectivity hub.',
   image: '/images/lifi_wifi/lifi_wifi.webp',
   category: 'Router',
   path: '/products/lumenfi-router',

@@ -4,12 +4,10 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import Image from 'next/image';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
+import PreorderLink from '../../common/PreorderLink';
 
 const geist = { fontFamily: 'var(--font-geist-sans), Geist Sans, sans-serif' };
 const inter = { fontFamily: 'var(--font-inter, Inter), ui-sans-serif, system-ui, sans-serif' };
-
-const PRE_ORDER_URL =
-  'https://app.tilled.com/pay/cs_8WrwuiIiMrBieL21ZoLNZ#fidkdWxabmB8Jz8ndW5aR1d1bkgwdTxVYlNhd2tzbjFDMU8xNmZ2TE9WYDNTQEZjRjBkcF9UfH83fEpwSUl1Z2dMbDI8TWlHR2FPUTRsfEx9SFVSYElIdV82b0BWTzRLQDFkTXQzZkJ2UlIzNEg2MX9xTCcpJ2RmZmpwa3FabGEnPydkZmZxWkJpQmlWS1Z3bEtoPHJQMnFwfXJqYScpJ2RmZmpwa3Faa2RoYCc%2FJ0xodWB3bHBoJUJ3anB1J3g%3D';
 
 const CATALOG = [
   {
@@ -340,16 +338,13 @@ export default function PoleImageScroller() {
                 </ul>
               ) : null}
 
-              <a
-                href={PRE_ORDER_URL}
-                target="_blank"
-                rel="noopener noreferrer"
+              <PreorderLink
                 className="mt-5 inline-flex min-h-[2.85rem] w-full items-center justify-center gap-2 rounded-full bg-[#0D2240] px-7 text-sm !font-normal !text-white transition-opacity hover:opacity-90 sm:w-auto"
                 style={inter}
               >
                 Pre order now
                 <ArrowRight className="h-4 w-4" strokeWidth={1.75} />
-              </a>
+              </PreorderLink>
             </div>
 
             <div className="mt-8 min-h-0 lg:mt-auto">

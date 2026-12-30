@@ -50,7 +50,7 @@ export default function LiFiEcosystem() {
       <div className="relative z-10 mx-auto max-w-7xl px-6">
         <div className="mx-auto mb-10 max-w-3xl text-center sm:mb-12">
           <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-[#1A6EBF]/10 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-[#1A6EBF]">
-            Coming Soon — LiFi Lamp
+            Pre order now — LiFi Lamp
           </div>
           <h2 className="mb-4 text-3xl font-bold leading-tight tracking-tight text-[#0D2240] sm:text-4xl lg:text-5xl">
             One Lamp. <br className="hidden sm:block" />
@@ -77,7 +77,7 @@ export default function LiFiEcosystem() {
             <div className="relative flex flex-grow items-center justify-center p-4 sm:p-8">
               <Image
                 src="/images/pole/poles_ind.webp"
-                alt="LumenFi LiFi Lamp in a modern home interior"
+                alt="Lumen LiFi Lamp in a modern home interior"
                 width={900}
                 height={700}
                 className="h-auto w-full object-contain transition-transform duration-700 group-hover:scale-[1.02]"

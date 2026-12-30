@@ -17,8 +17,8 @@ export default function LifiLampPage() {
   return (
     <div className="relative min-h-screen overflow-x-clip lumen-page-bg text-[var(--lumen-navy)] antialiased">
       <PageMeta
-        title="Li-Fi Lamp (Li-Fi Bulb): Internet Through Light | LumenFi"
-        description="The LumenFi Li-Fi lamp sends internet through light. See how the Li-Fi lamp works, what you need to use it and how to get one."
+        title="Li-Fi Lamp (Li-Fi Bulb): Internet Through Light | Lumen LiFi"
+        description="The Lumen LiFi lamp sends internet through light. See how the Li-Fi lamp works, what you need to use it and how to get one."
         path="/lifi-lamp"
         image="/images/pole/poles_ind.webp"
         crumbs={[

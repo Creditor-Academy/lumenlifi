@@ -177,7 +177,7 @@ export default function ProductsPage() {
   return (
     <div className="relative min-h-screen overflow-x-clip font-sans lumen-page-bg text-slate-900 antialiased selection:bg-green-500 selection:text-white">
       <PageMeta
-        title="LumenFi Hardware Hub | LiFi Store | Lumen LiFi"
+        title="Lumen LiFi Hardware Hub | LiFi Store"
         description="Browse Lumen LiFi hardware for the home, including ceiling transmitters, receivers, and the conscious home collection."
         path="/products"
         image="/images/products/products_bgs.webp"

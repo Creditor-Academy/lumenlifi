@@ -1,5 +1,4 @@
-const PRE_ORDER_URL =
-  'https://app.tilled.com/pay/cs_8WrwuiIiMrBieL21ZoLNZ#fidkdWxabmB8Jz8ndW5aR1d1bkgwdTxVYlNhd2tzbjFDMU8xNmZ2TE9WYDNTQEZjRjBkcF9UfH83fEpwSUl1Z2dMbDI8TWlHR2FPUTRsfEx9SFVSYElIdV82b0BWTzRLQDFkTXQzZkJ2UlIzNEg2MX9xTCcpJ2RmZmpwa3FabGEnPydkZmZxWkJpQmlWS1Z3bEtoPHJQMnFwfXJqYScpJ2RmZmpwa3Faa2RoYCc%2FJ0xodWB3bHBoJUJ3anB1J3g%3D';
+import { LAMP_PREORDER_URL as PRE_ORDER_URL } from '../lib/preorder';
 
 const ALL_BLOG_POSTS = [
   {
@@ -2721,7 +2720,7 @@ const ALL_BLOG_POSTS = [
       },
       {
         "type": "p",
-        "text": "The [Lumen LiFi Lamp](/lifi-lamp) combines Wi-Fi 7 and LiFi in one piece of home décor, and the [LumenFi router](/products/lumenfi-router) brings Wi-Fi 7 and LiFi together in one hub. Read [how Wi-Fi 7 and LiFi work in one lamp](/blogs/wifi-7-and-lifi-in-one-lamp-how-it-works), or [contact us](/contact) to ask which setup suits your home."
+        "text": "The [Lumen LiFi Lamp](/lifi-lamp) combines Wi-Fi 7 and LiFi in one piece of home décor, and the [Lumen LiFi router](/products/lumenfi-router) brings Wi-Fi 7 and LiFi together in one hub. Read [how Wi-Fi 7 and LiFi work in one lamp](/blogs/wifi-7-and-lifi-in-one-lamp-how-it-works), or [contact us](/contact) to ask which setup suits your home."
       },
       {
         "type": "h2",
@@ -2918,7 +2917,7 @@ const ALL_BLOG_POSTS = [
       },
       {
         "type": "p",
-        "text": "So the layout question stays the same: a newer standard does not, by itself, turn a home that needs more coverage points into one that does not. If you are weighing an upgrade, see [Is Wi-Fi 7 worth the upgrade?](/blogs/is-wifi-7-worth-the-upgrade) and [Wi-Fi 6 vs Wi-Fi 7](/blogs/wifi-6-vs-wifi-7). For a Wi-Fi 7 router option, see the [LumenFi router](/products/lumenfi-router)."
+        "text": "So the layout question stays the same: a newer standard does not, by itself, turn a home that needs more coverage points into one that does not. If you are weighing an upgrade, see [Is Wi-Fi 7 worth the upgrade?](/blogs/is-wifi-7-worth-the-upgrade) and [Wi-Fi 6 vs Wi-Fi 7](/blogs/wifi-6-vs-wifi-7). For a Wi-Fi 7 router option, see the [Lumen LiFi router](/products/lumenfi-router)."
       },
       {
         "type": "h2",

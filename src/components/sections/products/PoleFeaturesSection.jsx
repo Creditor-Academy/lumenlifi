@@ -18,7 +18,7 @@ export default function PoleFeaturesSection() {
             className="!mt-4 !text-base !font-normal leading-relaxed text-[#0D2240]/60"
             style={inter}
           >
-            Home décor that lights your room and connects your devices with LiFi — launching soon.
+            Home décor that lights your room and connects your devices with LiFi — now available to pre-order.
           </p>
         </div>
 

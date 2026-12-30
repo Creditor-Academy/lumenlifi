@@ -125,7 +125,7 @@ export default function FrequentlyAskedQuestionsPage() {
                     {option.label}
                   </p>
                   <a
-                    href={`mailto:${option.email}?subject=LumenFi%20Help%20Inquiry`}
+                    href={`mailto:${option.email}?subject=Lumen%20LiFi%20Help%20Inquiry`}
                     className="mt-3 inline-flex items-center gap-2 !text-base !font-normal text-[#0D2240] transition-colors hover:text-[var(--lumen-cyan)] sm:!text-lg"
                     style={geist}
                   >
@@ -144,7 +144,7 @@ export default function FrequentlyAskedQuestionsPage() {
 
             <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
               <a
-                href={`mailto:${OPS_EMAIL}?subject=LumenFi%20Help%20Inquiry`}
+                href={`mailto:${OPS_EMAIL}?subject=Lumen%20LiFi%20Help%20Inquiry`}
                 className="inline-flex min-h-[3rem] items-center justify-center gap-2 rounded-full bg-[#0D2240] px-8 text-sm !font-normal !text-white transition-opacity hover:opacity-90"
                 style={inter}
               >

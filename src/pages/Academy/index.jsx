@@ -378,7 +378,7 @@ function HeroSection() {
           <div className="relative flex h-[5.25rem] w-[5.25rem] shrink-0 items-center justify-center overflow-hidden rounded-full bg-white p-1 shadow-[0_8px_28px_rgba(0,0,0,0.18)] sm:h-[6.25rem] sm:w-[6.25rem] sm:p-1.5">
             <Image
               src="/brand/logo.webp"
-              alt="LumenFi"
+              alt="Lumen LiFi"
               width={96}
               height={96}
               className="h-full w-full scale-[1.45] object-contain sm:scale-[1.5]"
@@ -387,7 +387,7 @@ function HeroSection() {
         </div>
 
         <h1 className="mb-5 text-5xl font-black tracking-tight text-white sm:text-6xl md:text-7xl">
-          LumenFi Academy
+          Lumen LiFi Academy
         </h1>
 
         <p className="mb-9 max-w-2xl text-base font-normal leading-relaxed text-white/65 sm:text-lg">
@@ -490,7 +490,7 @@ function CurriculumSection() {
             What You Will <span className="text-gradient-lumen">Learn.</span>
           </h2>
           <p className="text-[#4A6080] max-w-2xl mx-auto text-base leading-relaxed">
-            LumenFi Academy is designed to take you from a curious beginner to a Li-Fi expert. Our curriculum covers a wide range of subjects, breaking down complex concepts into easy-to-understand, actionable lessons.
+            Lumen LiFi Academy is designed to take you from a curious beginner to a Li-Fi expert. Our curriculum covers a wide range of subjects, breaking down complex concepts into easy-to-understand, actionable lessons.
           </p>
         </motion.div>
 
@@ -498,7 +498,7 @@ function CurriculumSection() {
           transition={{ duration: 0.7 }}
           className="relative w-full rounded-3xl overflow-hidden shadow-[0_24px_80px_rgba(13,34,64,0.12)] border border-[var(--lumen-border)] mb-14"
           style={{ aspectRatio: '16/6' }}>
-          <Image src={communityCreatorImg} alt="Lumenfi Curriculum" fill loading="lazy" className="object-cover" sizes="100vw" />
+          <Image src={communityCreatorImg} alt="Lumen LiFi Curriculum" fill loading="lazy" className="object-cover" sizes="100vw" />
         </motion.div>
 
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -765,10 +765,10 @@ function CommunityExperienceSection() {
           className="mb-12 text-center sm:mb-14"
         >
           <h2 className="mb-4 text-4xl font-black tracking-tight text-[#0D2240] md:text-5xl">
-            The LumenFi <span className="text-gradient-lumen">Community Experience.</span>
+            The Lumen LiFi <span className="text-gradient-lumen">Community Experience.</span>
           </h2>
           <p className="mx-auto max-w-xl text-base leading-relaxed text-[#4A6080]">
-            Learning doesn&apos;t happen in a vacuum. By joining LumenFi Academy, you become part of a movement.
+            Learning doesn&apos;t happen in a vacuum. By joining Lumen LiFi Academy, you become part of a movement.
           </p>
         </motion.div>
 
@@ -838,7 +838,7 @@ function CommunityExperienceSection() {
 /* ── SECTION 5: MONETIZE THE FUTURE ── */
 function MonetizeSection() {
   const benefits = [
-    { icon: Award, title: 'Become a Certified Reseller', desc: 'Once you complete our core curriculum, you\'ll have the opportunity to become an official LumenFi technology reseller.' },
+    { icon: Award, title: 'Become a Certified Reseller', desc: 'Once you complete our core curriculum, you\'ll have the opportunity to become an official Lumen LiFi technology reseller.' },
     { icon: Cpu, title: 'The Hardware Advantage', desc: 'As a certified partner, you will have access to the latest in Li-Fi technology.' },
     { icon: Handshake, title: 'Turnkey Business Model', desc: 'We provide you with the marketing materials, sales strategies, and ongoing support you need to successfully pitch and sell Li-Fi solutions to businesses and consumers in your area.' },
   ];
@@ -866,7 +866,7 @@ function MonetizeSection() {
             <span className="text-gradient-lumen">Monetize the Future.</span>
           </h2>
           <p className="text-base leading-relaxed text-white/65">
-            LumenFi Academy isn&apos;t just about education; it&apos;s about empowerment. We provide a unique opportunity for our members to turn their knowledge into a lucrative business.
+            Lumen LiFi Academy isn&apos;t just about education; it&apos;s about empowerment. We provide a unique opportunity for our members to turn their knowledge into a lucrative business.
           </p>
         </motion.div>
 
@@ -949,7 +949,7 @@ function ApplicationForm() {
             className="flex flex-col"
           >
             <h2 className="mb-4 text-4xl font-black tracking-tight text-[#0D2240] md:text-5xl">
-              Join <span className="text-gradient-lumen">LumenFi Academy</span> Today.
+              Join <span className="text-gradient-lumen">Lumen LiFi Academy</span> Today.
             </h2>
             <p className="mb-6 max-w-md text-base leading-relaxed text-[#4A6080]">
               Enroll for free and start building your future at the speed of light — curriculum, community, and reseller pathways in one place.

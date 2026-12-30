@@ -55,7 +55,7 @@ function CardBrandLink() {
       <div className="relative h-8 w-8 shrink-0 overflow-hidden rounded-md bg-white p-0.5">
         <Image
           src="/brand/logo.webp"
-          alt="LumenFi"
+          alt="Lumen LiFi"
           width={32}
           height={32}
           className="h-full w-full object-contain"
@@ -65,7 +65,7 @@ function CardBrandLink() {
         className="!text-sm !font-normal uppercase tracking-[0.14em] text-white"
         style={{ fontFamily: 'var(--font-geist-sans), Geist Sans, sans-serif' }}
       >
-        Lumen<span className="text-[var(--lumen-cyan)]">Fi</span>
+        Lumen <span className="text-[var(--lumen-cyan)]">LiFi</span>
       </span>
     </Link>
   );
